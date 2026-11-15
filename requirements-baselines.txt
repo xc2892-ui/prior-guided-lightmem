@@ -1,0 +1,6 @@
+# Install after: pip install -e vendor/LightMem
+# Public backend packages used by the original NaiveRAG toolkit; not a Mem0 experiment.
+mem0ai==1.0.2
+litellm==1.75.9
+backoff==2.2.1
+

@@ -1,0 +1,1104 @@
+{
+  "status": "13_completed_GPT_only_rows",
+  "source_summary_sha256": "f60bb03a647d265683410433fd82169b023ecee009ecef6c6efc2d95daadc97f",
+  "rows": [
+    {
+      "method": "LightMem",
+      "benchmark": "LongMemEval-S",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.5,
+      "th": 256,
+      "variant": "online",
+      "correct": 331,
+      "actual_judged": 495,
+      "fixed_paper_exclusions_counted_wrong": 5,
+      "accounted_denominator": 500,
+      "observed_accuracy_percent": 66.2,
+      "paper_accuracy_percent": 64.29,
+      "observed_minus_paper_accuracy_percentage_points": 1.9099999999999966,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 64.29,
+        "summary_input_k": 20.8,
+        "summary_output_k": 10.01,
+        "update_input_k": null,
+        "update_output_k": null,
+        "total_k": 30.81,
+        "calls": 25.67,
+        "runtime_seconds": 302.69
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": 13425541,
+        "summary_output_tokens": 4958789,
+        "update_input_tokens": null,
+        "update_output_tokens": null,
+        "total_tokens": 18384330,
+        "calls": 13037,
+        "runtime_seconds": 70527.93523632851
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 500,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 66.2,
+            "summary_input_k": 26.851082,
+            "summary_output_k": 9.917578,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 36.76866,
+            "calls": 26.074,
+            "runtime_seconds": 141.05587047265703
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 66.2,
+            "summary_input_k": 26.85,
+            "summary_output_k": 9.92,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 36.77,
+            "calls": 26.07,
+            "runtime_seconds": 141.06
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 1.91,
+            "summary_input_k": 6.051082,
+            "summary_output_k": -0.092422,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 5.95866,
+            "calls": 0.404,
+            "runtime_seconds": -161.634129527343
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 1.91,
+            "summary_input_k": 6.05,
+            "summary_output_k": -0.09,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 5.96,
+            "calls": 0.4,
+            "runtime_seconds": -161.63
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        },
+        "actually_constructed_histories": {
+          "efficiency_history_denominator": 495,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 66.2,
+            "summary_input_k": 27.12230505050505,
+            "summary_output_k": 10.017755555555556,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 37.14006060606061,
+            "calls": 26.33737373737374,
+            "runtime_seconds": 142.4806772451081
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 66.2,
+            "summary_input_k": 27.12,
+            "summary_output_k": 10.02,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 37.14,
+            "calls": 26.34,
+            "runtime_seconds": 142.48
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 1.91,
+            "summary_input_k": 6.322305050505051,
+            "summary_output_k": 0.0077555555555555555,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 6.330060606060606,
+            "calls": 0.6673737373737374,
+            "runtime_seconds": -160.2093227548919
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 1.91,
+            "summary_input_k": 6.32,
+            "summary_output_k": 0.01,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 6.33,
+            "calls": 0.67,
+            "runtime_seconds": -160.21
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "LightMem",
+      "benchmark": "LongMemEval-S",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.5,
+      "th": 256,
+      "variant": "offline-incremental",
+      "correct": 336,
+      "actual_judged": 495,
+      "fixed_paper_exclusions_counted_wrong": 5,
+      "accounted_denominator": 500,
+      "observed_accuracy_percent": 67.2,
+      "paper_accuracy_percent": 64.69,
+      "observed_minus_paper_accuracy_percentage_points": 2.510000000000005,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 64.69,
+        "summary_input_k": null,
+        "summary_output_k": null,
+        "update_input_k": 44.46,
+        "update_output_k": 2.56,
+        "total_k": 47.02,
+        "calls": 70.23,
+        "runtime_seconds": 342.63
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": null,
+        "summary_output_tokens": null,
+        "update_input_tokens": 6460139,
+        "update_output_tokens": 465352,
+        "total_tokens": 6925491,
+        "calls": 10377,
+        "runtime_seconds": 10835.202532887692
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 500,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 67.2,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 12.920278,
+            "update_output_k": 0.930704,
+            "total_k": 13.850982,
+            "calls": 20.754,
+            "runtime_seconds": 21.670405065775384
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 67.2,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 12.92,
+            "update_output_k": 0.93,
+            "total_k": 13.85,
+            "calls": 20.75,
+            "runtime_seconds": 21.67
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 2.51,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -31.539722,
+            "update_output_k": -1.629296,
+            "total_k": -33.169018,
+            "calls": -49.476,
+            "runtime_seconds": -320.95959493422464
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 2.51,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -31.54,
+            "update_output_k": -1.63,
+            "total_k": -33.17,
+            "calls": -49.48,
+            "runtime_seconds": -320.96
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        },
+        "actually_constructed_histories": {
+          "efficiency_history_denominator": 495,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 67.2,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 13.050785858585858,
+            "update_output_k": 0.9401050505050506,
+            "total_k": 13.99089090909091,
+            "calls": 20.963636363636365,
+            "runtime_seconds": 21.889298046237762
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 67.2,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 13.05,
+            "update_output_k": 0.94,
+            "total_k": 13.99,
+            "calls": 20.96,
+            "runtime_seconds": 21.89
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 2.51,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -31.409214141414143,
+            "update_output_k": -1.6198949494949495,
+            "total_k": -33.02910909090909,
+            "calls": -49.266363636363636,
+            "runtime_seconds": -320.74070195376225
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 2.51,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -31.41,
+            "update_output_k": -1.62,
+            "total_k": -33.03,
+            "calls": -49.27,
+            "runtime_seconds": -320.74
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "LightMem",
+      "benchmark": "LongMemEval-S",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.6,
+      "th": 256,
+      "variant": "online",
+      "correct": 372,
+      "actual_judged": 495,
+      "fixed_paper_exclusions_counted_wrong": 5,
+      "accounted_denominator": 500,
+      "observed_accuracy_percent": 74.4,
+      "paper_accuracy_percent": 67.78,
+      "observed_minus_paper_accuracy_percentage_points": 6.6200000000000045,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 67.78,
+        "summary_input_k": 24.58,
+        "summary_output_k": 10.53,
+        "update_input_k": null,
+        "update_output_k": null,
+        "total_k": 35.11,
+        "calls": 30.47,
+        "runtime_seconds": 329.61
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": 15553232,
+        "summary_output_tokens": 5365469,
+        "update_input_tokens": null,
+        "update_output_tokens": null,
+        "total_tokens": 20918701,
+        "calls": 15555,
+        "runtime_seconds": 75519.78869596915
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 500,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 74.4,
+            "summary_input_k": 31.106464,
+            "summary_output_k": 10.730938,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 41.837402,
+            "calls": 31.11,
+            "runtime_seconds": 151.0395773919383
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 74.4,
+            "summary_input_k": 31.11,
+            "summary_output_k": 10.73,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 41.84,
+            "calls": 31.11,
+            "runtime_seconds": 151.04
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 6.62,
+            "summary_input_k": 6.526464,
+            "summary_output_k": 0.200938,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 6.727402,
+            "calls": 0.64,
+            "runtime_seconds": -178.5704226080617
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 6.62,
+            "summary_input_k": 6.53,
+            "summary_output_k": 0.2,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 6.73,
+            "calls": 0.64,
+            "runtime_seconds": -178.57
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        },
+        "actually_constructed_histories": {
+          "efficiency_history_denominator": 495,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 74.4,
+            "summary_input_k": 31.420670707070705,
+            "summary_output_k": 10.839331313131312,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 42.26000202020202,
+            "calls": 31.424242424242426,
+            "runtime_seconds": 152.56522968882658
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 74.4,
+            "summary_input_k": 31.42,
+            "summary_output_k": 10.84,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 42.26,
+            "calls": 31.42,
+            "runtime_seconds": 152.57
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 6.62,
+            "summary_input_k": 6.840670707070707,
+            "summary_output_k": 0.3093313131313131,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 7.15000202020202,
+            "calls": 0.9542424242424242,
+            "runtime_seconds": -177.04477031117344
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 6.62,
+            "summary_input_k": 6.84,
+            "summary_output_k": 0.31,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 7.15,
+            "calls": 0.95,
+            "runtime_seconds": -177.04
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "LightMem",
+      "benchmark": "LongMemEval-S",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.6,
+      "th": 256,
+      "variant": "offline-incremental",
+      "correct": 368,
+      "actual_judged": 495,
+      "fixed_paper_exclusions_counted_wrong": 5,
+      "accounted_denominator": 500,
+      "observed_accuracy_percent": 73.6,
+      "paper_accuracy_percent": 65.39,
+      "observed_minus_paper_accuracy_percentage_points": 8.209999999999994,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 65.39,
+        "summary_input_k": null,
+        "summary_output_k": null,
+        "update_input_k": 53.98,
+        "update_output_k": 3.18,
+        "total_k": 57.16,
+        "calls": 85.07,
+        "runtime_seconds": 411.56
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": null,
+        "summary_output_tokens": null,
+        "update_input_tokens": 8184753,
+        "update_output_tokens": 578642,
+        "total_tokens": 8763395,
+        "calls": 13162,
+        "runtime_seconds": 11943.326610022923
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 500,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 73.6,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 16.369506,
+            "update_output_k": 1.157284,
+            "total_k": 17.52679,
+            "calls": 26.324,
+            "runtime_seconds": 23.886653220045847
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 73.6,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 16.37,
+            "update_output_k": 1.16,
+            "total_k": 17.53,
+            "calls": 26.32,
+            "runtime_seconds": 23.89
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 8.21,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -37.610494,
+            "update_output_k": -2.022716,
+            "total_k": -39.63321,
+            "calls": -58.746,
+            "runtime_seconds": -387.67334677995416
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 8.21,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -37.61,
+            "update_output_k": -2.02,
+            "total_k": -39.63,
+            "calls": -58.75,
+            "runtime_seconds": -387.67
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        },
+        "actually_constructed_histories": {
+          "efficiency_history_denominator": 495,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 73.6,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 16.534854545454547,
+            "update_output_k": 1.1689737373737374,
+            "total_k": 17.703828282828283,
+            "calls": 26.58989898989899,
+            "runtime_seconds": 24.127932545500855
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 73.6,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 16.53,
+            "update_output_k": 1.17,
+            "total_k": 17.7,
+            "calls": 26.59,
+            "runtime_seconds": 24.13
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 8.21,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -37.445145454545454,
+            "update_output_k": -2.0110262626262627,
+            "total_k": -39.45617171717172,
+            "calls": -58.48010101010101,
+            "runtime_seconds": -387.43206745449913
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 8.21,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -37.45,
+            "update_output_k": -2.01,
+            "total_k": -39.46,
+            "calls": -58.48,
+            "runtime_seconds": -387.43
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "LightMem",
+      "benchmark": "LongMemEval-S",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.7,
+      "th": 512,
+      "variant": "online",
+      "correct": 369,
+      "actual_judged": 495,
+      "fixed_paper_exclusions_counted_wrong": 5,
+      "accounted_denominator": 500,
+      "observed_accuracy_percent": 73.8,
+      "paper_accuracy_percent": 68.64,
+      "observed_minus_paper_accuracy_percentage_points": 5.159999999999997,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 68.64,
+        "summary_input_k": 18.88,
+        "summary_output_k": 9.37,
+        "update_input_k": null,
+        "update_output_k": null,
+        "total_k": 28.25,
+        "calls": 18.43,
+        "runtime_seconds": 283.76
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": 12856676,
+        "summary_output_tokens": 4691468,
+        "update_input_tokens": null,
+        "update_output_tokens": null,
+        "total_tokens": 17548144,
+        "calls": 10016,
+        "runtime_seconds": 72671.46934605017
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 500,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 73.8,
+            "summary_input_k": 25.713352,
+            "summary_output_k": 9.382936,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 35.096288,
+            "calls": 20.032,
+            "runtime_seconds": 145.34293869210035
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 73.8,
+            "summary_input_k": 25.71,
+            "summary_output_k": 9.38,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 35.1,
+            "calls": 20.03,
+            "runtime_seconds": 145.34
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 5.16,
+            "summary_input_k": 6.833352,
+            "summary_output_k": 0.012936,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 6.846288,
+            "calls": 1.602,
+            "runtime_seconds": -138.41706130789967
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 5.16,
+            "summary_input_k": 6.83,
+            "summary_output_k": 0.01,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 6.85,
+            "calls": 1.6,
+            "runtime_seconds": -138.42
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        },
+        "actually_constructed_histories": {
+          "efficiency_history_denominator": 495,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 73.8,
+            "summary_input_k": 25.973082828282827,
+            "summary_output_k": 9.47771313131313,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 35.45079595959596,
+            "calls": 20.234343434343433,
+            "runtime_seconds": 146.81104918393973
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 73.8,
+            "summary_input_k": 25.97,
+            "summary_output_k": 9.48,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 35.45,
+            "calls": 20.23,
+            "runtime_seconds": 146.81
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 5.16,
+            "summary_input_k": 7.093082828282828,
+            "summary_output_k": 0.10771313131313132,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 7.200795959595959,
+            "calls": 1.8043434343434344,
+            "runtime_seconds": -136.94895081606026
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 5.16,
+            "summary_input_k": 7.09,
+            "summary_output_k": 0.11,
+            "update_input_k": null,
+            "update_output_k": null,
+            "total_k": 7.2,
+            "calls": 1.8,
+            "runtime_seconds": -136.95
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "LightMem",
+      "benchmark": "LongMemEval-S",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.7,
+      "th": 512,
+      "variant": "offline-incremental",
+      "correct": 359,
+      "actual_judged": 495,
+      "fixed_paper_exclusions_counted_wrong": 5,
+      "accounted_denominator": 500,
+      "observed_accuracy_percent": 71.8,
+      "paper_accuracy_percent": 67.07,
+      "observed_minus_paper_accuracy_percentage_points": 4.730000000000004,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 67.07,
+        "summary_input_k": null,
+        "summary_output_k": null,
+        "update_input_k": 79.38,
+        "update_output_k": 4.06,
+        "total_k": 83.44,
+        "calls": 125.47,
+        "runtime_seconds": 496.03
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": null,
+        "summary_output_tokens": null,
+        "update_input_tokens": 6676043,
+        "update_output_tokens": 465083,
+        "total_tokens": 7141126,
+        "calls": 10741,
+        "runtime_seconds": 10660.403734168038
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 500,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 71.8,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 13.352086,
+            "update_output_k": 0.930166,
+            "total_k": 14.282252,
+            "calls": 21.482,
+            "runtime_seconds": 21.320807468336078
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 71.8,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 13.35,
+            "update_output_k": 0.93,
+            "total_k": 14.28,
+            "calls": 21.48,
+            "runtime_seconds": 21.32
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 4.73,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -66.027914,
+            "update_output_k": -3.129834,
+            "total_k": -69.157748,
+            "calls": -103.988,
+            "runtime_seconds": -474.7091925316639
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 4.73,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -66.03,
+            "update_output_k": -3.13,
+            "total_k": -69.16,
+            "calls": -103.99,
+            "runtime_seconds": -474.71
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        },
+        "actually_constructed_histories": {
+          "efficiency_history_denominator": 495,
+          "accuracy_denominator_unchanged": 500,
+          "observed_unrounded": {
+            "accuracy_percent": 71.8,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 13.486955555555555,
+            "update_output_k": 0.9395616161616162,
+            "total_k": 14.426517171717173,
+            "calls": 21.6989898989899,
+            "runtime_seconds": 21.53616915993543
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 71.8,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": 13.49,
+            "update_output_k": 0.94,
+            "total_k": 14.43,
+            "calls": 21.7,
+            "runtime_seconds": 21.54
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 4.73,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -65.89304444444444,
+            "update_output_k": -3.120438383838384,
+            "total_k": -69.01348282828283,
+            "calls": -103.7710101010101,
+            "runtime_seconds": -474.49383084006456
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 4.73,
+            "summary_input_k": null,
+            "summary_output_k": null,
+            "update_input_k": -65.89,
+            "update_output_k": -3.12,
+            "total_k": -69.01,
+            "calls": -103.77,
+            "runtime_seconds": -474.49
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "LightMem",
+      "benchmark": "LoCoMo",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.7,
+      "th": 512,
+      "variant": "online+offline",
+      "correct": 1118,
+      "actual_judged": 1540,
+      "fixed_paper_exclusions_counted_wrong": 0,
+      "accounted_denominator": 1540,
+      "observed_accuracy_percent": 72.59740259740259,
+      "paper_accuracy_percent": 71.95,
+      "observed_minus_paper_accuracy_percentage_points": 0.6474025974025892,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 71.95,
+        "summary_input_k": 73.19,
+        "summary_output_k": 20.13,
+        "update_input_k": 6.05,
+        "update_output_k": 0.4,
+        "total_k": 99.76,
+        "calls": 41.65,
+        "runtime_seconds": 848.49
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": 731893,
+        "summary_output_tokens": 202290,
+        "update_input_tokens": 55645,
+        "update_output_tokens": 3613,
+        "total_tokens": 993441,
+        "calls": 407,
+        "runtime_seconds": 3875.9571002791636
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 10,
+          "accuracy_denominator_unchanged": 1540,
+          "observed_unrounded": {
+            "accuracy_percent": 72.59740259740259,
+            "summary_input_k": 73.1893,
+            "summary_output_k": 20.229,
+            "update_input_k": 5.5645,
+            "update_output_k": 0.3613,
+            "total_k": 99.3441,
+            "calls": 40.7,
+            "runtime_seconds": 387.59571002791637
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 72.6,
+            "summary_input_k": 73.19,
+            "summary_output_k": 20.23,
+            "update_input_k": 5.56,
+            "update_output_k": 0.36,
+            "total_k": 99.34,
+            "calls": 40.7,
+            "runtime_seconds": 387.6
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 0.6474025974025974,
+            "summary_input_k": -0.0007,
+            "summary_output_k": 0.099,
+            "update_input_k": -0.4855,
+            "update_output_k": -0.0387,
+            "total_k": -0.4159,
+            "calls": -0.95,
+            "runtime_seconds": -460.89428997208364
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 0.65,
+            "summary_input_k": 0.0,
+            "summary_output_k": 0.1,
+            "update_input_k": -0.49,
+            "update_output_k": -0.04,
+            "total_k": -0.42,
+            "calls": -0.95,
+            "runtime_seconds": -460.89
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "LightMem",
+      "benchmark": "LoCoMo",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.7,
+      "th": 768,
+      "variant": "online+offline",
+      "correct": 1115,
+      "actual_judged": 1540,
+      "fixed_paper_exclusions_counted_wrong": 0,
+      "accounted_denominator": 1540,
+      "observed_accuracy_percent": 72.40259740259741,
+      "paper_accuracy_percent": 70.26,
+      "observed_minus_paper_accuracy_percentage_points": 2.142597402597403,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 70.26,
+        "summary_input_k": 57.54,
+        "summary_output_k": 18.92,
+        "update_input_k": 3.79,
+        "update_output_k": 0.23,
+        "total_k": 80.48,
+        "calls": 29.55,
+        "runtime_seconds": 737.8
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": 555360,
+        "summary_output_tokens": 178075,
+        "update_input_tokens": 39970,
+        "update_output_tokens": 2557,
+        "total_tokens": 775962,
+        "calls": 260,
+        "runtime_seconds": 3330.3322683549486
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 10,
+          "accuracy_denominator_unchanged": 1540,
+          "observed_unrounded": {
+            "accuracy_percent": 72.40259740259741,
+            "summary_input_k": 55.536,
+            "summary_output_k": 17.8075,
+            "update_input_k": 3.997,
+            "update_output_k": 0.2557,
+            "total_k": 77.5962,
+            "calls": 26.0,
+            "runtime_seconds": 333.0332268354949
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 72.4,
+            "summary_input_k": 55.54,
+            "summary_output_k": 17.81,
+            "update_input_k": 4.0,
+            "update_output_k": 0.26,
+            "total_k": 77.6,
+            "calls": 26.0,
+            "runtime_seconds": 333.03
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 2.1425974025974024,
+            "summary_input_k": -2.004,
+            "summary_output_k": -1.1125,
+            "update_input_k": 0.207,
+            "update_output_k": 0.0257,
+            "total_k": -2.8838,
+            "calls": -3.55,
+            "runtime_seconds": -404.76677316450514
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 2.14,
+            "summary_input_k": -2.0,
+            "summary_output_k": -1.11,
+            "update_input_k": 0.21,
+            "update_output_k": 0.03,
+            "total_k": -2.88,
+            "calls": -3.55,
+            "runtime_seconds": -404.77
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "LightMem",
+      "benchmark": "LoCoMo",
+      "model": "gpt-4o-mini-2024-07-18",
+      "r": 0.8,
+      "th": 768,
+      "variant": "online+offline",
+      "correct": 1138,
+      "actual_judged": 1540,
+      "fixed_paper_exclusions_counted_wrong": 0,
+      "accounted_denominator": 1540,
+      "observed_accuracy_percent": 73.8961038961039,
+      "paper_accuracy_percent": 72.99,
+      "observed_minus_paper_accuracy_percentage_points": 0.9061038961039003,
+      "paper_metric_target_columns": {
+        "accuracy_percent": 72.99,
+        "summary_input_k": 62.82,
+        "summary_output_k": 17.95,
+        "update_input_k": 4.14,
+        "update_output_k": 0.28,
+        "total_k": 85.19,
+        "calls": 29.83,
+        "runtime_seconds": 815.32
+      },
+      "raw_observed_memory_totals": {
+        "summary_input_tokens": 628201,
+        "summary_output_tokens": 180747,
+        "update_input_tokens": 41744,
+        "update_output_tokens": 2979,
+        "total_tokens": 853671,
+        "calls": 298,
+        "runtime_seconds": 3409.3714145387057
+      },
+      "efficiency_comparisons_by_normalizer": {
+        "scheduled_histories": {
+          "efficiency_history_denominator": 10,
+          "accuracy_denominator_unchanged": 1540,
+          "observed_unrounded": {
+            "accuracy_percent": 73.8961038961039,
+            "summary_input_k": 62.8201,
+            "summary_output_k": 18.0747,
+            "update_input_k": 4.1744,
+            "update_output_k": 0.2979,
+            "total_k": 85.3671,
+            "calls": 29.8,
+            "runtime_seconds": 340.9371414538706
+          },
+          "observed_table_2dp": {
+            "accuracy_percent": 73.9,
+            "summary_input_k": 62.82,
+            "summary_output_k": 18.07,
+            "update_input_k": 4.17,
+            "update_output_k": 0.3,
+            "total_k": 85.37,
+            "calls": 29.8,
+            "runtime_seconds": 340.94
+          },
+          "observed_minus_paper_unrounded": {
+            "accuracy_percent": 0.9061038961038961,
+            "summary_input_k": 0.0001,
+            "summary_output_k": 0.1247,
+            "update_input_k": 0.0344,
+            "update_output_k": 0.0179,
+            "total_k": 0.1771,
+            "calls": -0.03,
+            "runtime_seconds": -474.38285854612946
+          },
+          "observed_minus_paper_table_2dp": {
+            "accuracy_percent": 0.91,
+            "summary_input_k": 0.0,
+            "summary_output_k": 0.12,
+            "update_input_k": 0.03,
+            "update_output_k": 0.02,
+            "total_k": 0.18,
+            "calls": -0.03,
+            "runtime_seconds": -474.38
+          },
+          "accuracy_difference_unit": "percentage points; remaining differences use their column unit"
+        }
+      },
+      "scientific_coverage_verified": true
+    },
+    {
+      "method": "FullText",
+      "benchmark": "LongMemEval-S",
+      "model": "gpt-4o-mini-2024-07-18",
+      "variant": "public_code_baseline",
+      "correct": 291,
+      "actual_QA": 500,
+      "actual_judged": 500,
+      "fixed_paper_exclusions_counted_wrong": 0,
+      "accounted_denominator": 500,
+      "observed_accuracy_percent": 58.2,
+      "paper_accuracy_percent": 56.8,
+      "observed_minus_paper_accuracy_percentage_points": 1.4000000000000057,
+      "memory_construction_LLM_calls": 0,
+      "memory_construction_LLM_tokens": 0,
+      "QA_plus_judge_successful_requests": 1000,
+      "scientific_coverage_verified": true,
+      "paper_historical_payload_equivalence_verified": false
+    },
+    {
+      "method": "NaiveRAG",
+      "benchmark": "LongMemEval-S",
+      "model": "gpt-4o-mini-2024-07-18",
+      "variant": "public_code_baseline",
+      "correct": 295,
+      "actual_QA": 500,
+      "actual_judged": 500,
+      "fixed_paper_exclusions_counted_wrong": 0,
+      "accounted_denominator": 500,
+      "observed_accuracy_percent": 59.0,
+      "paper_accuracy_percent": 61,
+      "observed_minus_paper_accuracy_percentage_points": -2.0,
+      "memory_construction_LLM_calls": 0,
+      "memory_construction_LLM_tokens": 0,
+      "QA_plus_judge_successful_requests": 1000,
+      "scientific_coverage_verified": true,
+      "paper_historical_payload_equivalence_verified": false
+    },
+    {
+      "method": "NaiveRAG",
+      "benchmark": "LoCoMo",
+      "model": "gpt-4o-mini-2024-07-18",
+      "variant": "public_code_baseline",
+      "correct": 1031,
+      "actual_QA": 1540,
+      "actual_judged": 1540,
+      "fixed_paper_exclusions_counted_wrong": 0,
+      "accounted_denominator": 1540,
+      "observed_accuracy_percent": 66.94805194805195,
+      "paper_accuracy_percent": 63.64,
+      "observed_minus_paper_accuracy_percentage_points": 3.308051948051954,
+      "memory_construction_LLM_calls": 0,
+      "memory_construction_LLM_tokens": 0,
+      "QA_plus_judge_successful_requests": 3080,
+      "scientific_coverage_verified": true,
+      "paper_historical_payload_equivalence_verified": false
+    },
+    {
+      "method": "FullText",
+      "benchmark": "LoCoMo",
+      "model": "gpt-4o-mini-2024-07-18",
+      "variant": "public_code_baseline",
+      "correct": 1107,
+      "actual_QA": 1540,
+      "actual_judged": 1540,
+      "fixed_paper_exclusions_counted_wrong": 0,
+      "accounted_denominator": 1540,
+      "observed_accuracy_percent": 71.88311688311688,
+      "paper_accuracy_percent": 71.83,
+      "observed_minus_paper_accuracy_percentage_points": 0.05311688311688556,
+      "memory_construction_LLM_calls": 0,
+      "memory_construction_LLM_tokens": 0,
+      "QA_plus_judge_successful_requests": 3080,
+      "scientific_coverage_verified": true,
+      "paper_historical_payload_equivalence_verified": false
+    }
+  ],
+  "limitations": [
+    "The13 rows are the explicitly scoped GPT-only subset; other backbones and other baselines are not reproduced.",
+    "LightMem LongMemEval-S accuracy uses500 accounted questions:495 actual judges plus5 fixed paper corrupted histories counted wrong. Efficiency reported for both500 scheduled and495 actually constructed histories; no extra exclusions or fake judges.",
+    "Summary/Update input/output columns are separate. Raw counts are normalized before independently rounding each displayed column; displayed totals need not equal sums of rounded components.",
+    "LightMem LME OP denotes incremental offline cost; LightMem LoCoMo totals include online plus offline memory operations. API/token gaps, especially LME offline, remain unresolved and are not explained by GPU differences or algorithmic improvements.",
+    "Current public LightMem source contains author issue61 code changes; exact historical paper scoring/Calls accounting and payloads are not fully established. External compatibility shim and recovery harnesses are separately pinned/disclosed.",
+    "Runtime measurements reflect different hardware, API conditions, concurrency, initialization, audit IO and recoveries; they are not like-for-like paper speedups.",
+    "The two newly reproduced LoCoMo baselines use public toolkit flatQA(system+user) and native strictJSON judge, while completed LightMem used native system-only ANSWER_PROMPT. These are not an identical-prompt three-way controlled comparison.",
+    "Public original LongMemEval FullText baseline protocol is used; exact historical paper FullText payload and105.07k Total input/output split are unverified. QA/judge fees are not memory-construction fees.",
+    "NaiveLME fresh-process and closed-store-clone IO/recovery are disclosed; the original retrieval RuntimeError root cause remains unknown.",
+    "FullText LoCoMo uses14 real construction attempts across generations but10 unique scientific conversations; recorded successful-call timing omits unavailable timing for oldunknown/collateral failures, while their known/unknown fee evidence is retained.",
+    "Accuracy differences from paper are descriptive arithmetic comparisons; numerical equality, statistical significance and algorithmic superiority are not established."
+  ],
+  "source_of_values": "Completed experiments; this export is not a new model run."
+}

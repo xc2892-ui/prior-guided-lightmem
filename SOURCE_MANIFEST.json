@@ -1,0 +1,1280 @@
+{
+  "schema_version": 1,
+  "description": "Source-only publication; this manifest excludes itself.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 260,
+      "sha256": "a5295a40792718f039cd49950210264a9a7e1eaa1a9aa31aad961bccfff99bd0",
+      "git_blob_sha1": "f0d17d862bc59628693b187a2e5fdaf99914de60"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1485,
+      "sha256": "31c41857bbe58ee72c9c27ccf7369f51b2f14c673e8f920e42e681637a258116",
+      "git_blob_sha1": "9d16119f8fbbc879deb4381b0febf20aad0b61e0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10074,
+      "sha256": "37f9a9ec747ed8cda4c93c5a553e28fca0a29c9e4333770613705d07cf915f8a",
+      "git_blob_sha1": "1810a7e14f58b79ef9e6c484ef73aee521236fe7"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 2682,
+      "sha256": "618d17a1003dcfcaffae61a5bebe1a3c876cf768307b4a1ce11eb1c12aa65542",
+      "git_blob_sha1": "136e25d76944c178234dcefc909cfe76244f5985"
+    },
+    {
+      "path": "artifacts/fulltext-sources/LongMemEval-9e0b455f4ef0e2ab8f2e582289761153549043fc/LICENSE",
+      "bytes": 1062,
+      "sha256": "d3c4b9aa54759df6ded337978a6f3b55b75615e5e4525c3b82d7e2627d4b9732",
+      "git_blob_sha1": "2e2c8491038bf0383c324a478b66a4663833efea"
+    },
+    {
+      "path": "artifacts/fulltext-sources/LongMemEval-9e0b455f4ef0e2ab8f2e582289761153549043fc/README.md",
+      "bytes": 15970,
+      "sha256": "c4ff45676683d9e2f7cf7d9099d26426f14635ec110dbb1da818d1019a142573",
+      "git_blob_sha1": "3490db4f796c14903788ecb3e33f056cab438bb0"
+    },
+    {
+      "path": "artifacts/fulltext-sources/LongMemEval-9e0b455f4ef0e2ab8f2e582289761153549043fc/requirements-lite.txt",
+      "bytes": 79,
+      "sha256": "d9d66e3c70fa859855f0fb47f3b3ee39b881d599e27f9b10ba725c7796a9d14b",
+      "git_blob_sha1": "04284937568b5bf27d60a76aba06773bb01cdfd7"
+    },
+    {
+      "path": "artifacts/fulltext-sources/LongMemEval-9e0b455f4ef0e2ab8f2e582289761153549043fc/sources.manifest.json",
+      "bytes": 4753,
+      "sha256": "c27ba566b33588ae68e9e9ebc408ee466ba7e0964b7bfef8ffef87314d8680e6",
+      "git_blob_sha1": "8a885ca33017cf0ea3dc19d4354cc3ac5bae7fff"
+    },
+    {
+      "path": "artifacts/fulltext-sources/LongMemEval-9e0b455f4ef0e2ab8f2e582289761153549043fc/src/evaluation/evaluate_qa.py",
+      "bytes": 7436,
+      "sha256": "ecce9c4c79dc89d99534ac17b383a5cbb5b9f0c69ee98adaf0684742e3d95251",
+      "git_blob_sha1": "4732f3772b04a2b9069121ade304e6320494abc2"
+    },
+    {
+      "path": "artifacts/fulltext-sources/LongMemEval-9e0b455f4ef0e2ab8f2e582289761153549043fc/src/generation/run_generation.py",
+      "bytes": 21608,
+      "sha256": "4f1eb3c69d7ad40f04065b9c0bc86f6582441018fc6ff751d162d66c95baf672",
+      "git_blob_sha1": "8e9e0f25b804d3d0afbadc9619264b0c7a275dc0"
+    },
+    {
+      "path": "artifacts/fulltext-sources/LongMemEval-9e0b455f4ef0e2ab8f2e582289761153549043fc/src/generation/run_generation.sh",
+      "bytes": 3308,
+      "sha256": "6602147b866eca4a80acdf5e6689389586086216c9198fce7b8380b7495c5422",
+      "git_blob_sha1": "a95ae534d229e477fa8e63dc383090f2d6006085"
+    },
+    {
+      "path": "docs/IMPLEMENTATION.md",
+      "bytes": 5402,
+      "sha256": "32fbacf2ab7514efa80c96d4b702392fb13d1f2cf3a65d035d1b93a349c2990d",
+      "git_blob_sha1": "089ebaeae94c6978117d2b00ec2ba2b2219b6510"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 2580,
+      "sha256": "fbc730331540b0ad9c62575f80e36d29544fcbc6b5238f1921ac00de9c55eb68",
+      "git_blob_sha1": "bd343f2c34c5883e82db0fd8a632303174748f93"
+    },
+    {
+      "path": "environment/observed-locomo-packages.json",
+      "bytes": 3880,
+      "sha256": "c19432ed2a870afb296241a0ede42075f04a1796a297171c839f4657a202b551",
+      "git_blob_sha1": "f476f98a1dc44ab54acb46bba133dcef2e839523"
+    },
+    {
+      "path": "provenance/copied-source-files.json",
+      "bytes": 36115,
+      "sha256": "5699264fcd24730961bd103e10397c60e36ca6ef7e52e1e39da40433f98eff3c",
+      "git_blob_sha1": "9008f4c7a96852bb3750dd533736791d2e3511ed"
+    },
+    {
+      "path": "provenance/model-files.lock.json",
+      "bytes": 1980,
+      "sha256": "6e8315ad2309ae44ecbe1ccbb76f3584c122eaafb3f1330f1b66f8609f25454b",
+      "git_blob_sha1": "5d4bf84c74f06e294d583f3e079021aae2503c27"
+    },
+    {
+      "path": "reproduction/api_global_budget.py",
+      "bytes": 14526,
+      "sha256": "b5b2cd8234e8a472697c335438d696cc527831c9de60dde7a475e04d0c0f49aa",
+      "git_blob_sha1": "866c0685d5f981ea07f22bab9d4c276b2cfa2d29"
+    },
+    {
+      "path": "reproduction/api_meter.py",
+      "bytes": 24216,
+      "sha256": "87d050608d77d6a8e1563f8330758b13d8695ec6559bcea2d795304a85b77c40",
+      "git_blob_sha1": "9485191f02aef85d37cfb060b663c3c150c664e5"
+    },
+    {
+      "path": "reproduction/archive_completed_run.py",
+      "bytes": 21571,
+      "sha256": "b3ac74e8e4cb1a94e131314934e5ca1aa201b84ef3401317984e40c1433f4823",
+      "git_blob_sha1": "adabd0fe75f86811833afcc90a24af90aee6068c"
+    },
+    {
+      "path": "reproduction/assets.lock.json",
+      "bytes": 997,
+      "sha256": "58fae16600c5a35e2c40fc543ec2ae7d699ece24c55ff033314c0396dae68eea",
+      "git_blob_sha1": "f913e2f51dc1e3a3271253de91efeb021637a7db"
+    },
+    {
+      "path": "reproduction/audits/adapt_locomo_final_binding_proofs.py",
+      "bytes": 10183,
+      "sha256": "c1b1c0f15e3a7016ebb8924f06b272fca21a542f01c8f43f20a41c93f9733042",
+      "git_blob_sha1": "6e382d821f717cdfad4f418644a770430cb1a0f3"
+    },
+    {
+      "path": "reproduction/audits/audit_source_id_log.py",
+      "bytes": 9376,
+      "sha256": "939b366789dfead596fc206d8fec209b4da32f1b8730464a249f2ead7ae9866b",
+      "git_blob_sha1": "52259d2e60323e37e2b5fb80c789e8fc3b72ce68"
+    },
+    {
+      "path": "reproduction/audits/bind_locomo_final_source_plan.py",
+      "bytes": 12126,
+      "sha256": "edd8df8722b518a35f3bfe20d1f3f7fd17c9983ebf7a25e74a29de6c230b3786",
+      "git_blob_sha1": "6f8c84feb25b6f54a9ed8047d35531a43029be75"
+    },
+    {
+      "path": "reproduction/audits/check_source_id_mapping.py",
+      "bytes": 7352,
+      "sha256": "b35b946f5cba2884b0ed45a2cf9b320049d4e7531c1e35ed5f8ee0d30909e503",
+      "git_blob_sha1": "dd9823a1c71b0da50c3ff5a4555e68bbe07c4fd8"
+    },
+    {
+      "path": "reproduction/audits/check_update_accounting.py",
+      "bytes": 7059,
+      "sha256": "07ee0de0bdbbfa883ef80cffe735ec8935350963c2ac77341d5da4f91376b383",
+      "git_blob_sha1": "753ee06cce0e8a0682926fd9f3f1bddfcbb9d6f6"
+    },
+    {
+      "path": "reproduction/audits/comparison_wrapper_worker.py",
+      "bytes": 5042,
+      "sha256": "fc27e3ea33231323cca45ae61567458960cf669adb43be63c6f34ddefa63be99",
+      "git_blob_sha1": "07f18be8e18d0262208f90b558d71f0a3de3ad02"
+    },
+    {
+      "path": "reproduction/audits/official_comparison_hooks.py",
+      "bytes": 13317,
+      "sha256": "23db35f876dff1c3850201e4b9b953c80d22e84378759ca7f0ee45069ca68182",
+      "git_blob_sha1": "dd017a0d8e181e76470df4d0d9a754ca2be4d96e"
+    },
+    {
+      "path": "reproduction/audits/preflight_locomo_baselines.py",
+      "bytes": 6239,
+      "sha256": "0e2f3b7e5a949ea480a3e364321c668d520821417234989520b5f285510dc740",
+      "git_blob_sha1": "705e433fc60f1e9a20b649710aa05e574a15b5bc"
+    },
+    {
+      "path": "reproduction/audits/prepare_lme_backup.py",
+      "bytes": 16982,
+      "sha256": "9aae3b5dcc6a4c1c39ee6997f3e80193ac17dc0d34f0d83bd8ebc535d48fbf6d",
+      "git_blob_sha1": "c8ed0eefdc4f51da6461f6a9b77781aabf0ea523"
+    },
+    {
+      "path": "reproduction/audits/prepare_locomo_backup.py",
+      "bytes": 17829,
+      "sha256": "6e385090a6dd13a53907eb5a3dff42d41a9f02a1242a3ea36db120ea2688f589",
+      "git_blob_sha1": "3ed0aaadb5e2923efc26541c84e859abad267803"
+    },
+    {
+      "path": "reproduction/audits/prepare_locomo_final_backup.py",
+      "bytes": 17058,
+      "sha256": "faeede05e5a58bce8c5226c7f49c6d745c2b7b346dfb085cbeff3a478e2506be",
+      "git_blob_sha1": "4072a58de084ebb86d0467e329b9bc5ff60b6a33"
+    },
+    {
+      "path": "reproduction/audits/prepare_locomo_recovery_backup.py",
+      "bytes": 25110,
+      "sha256": "84be39dae5b359fcf7b4e7c7a57a56fc67a205a335263e3b8e83ed93091b26fc",
+      "git_blob_sha1": "5b2113e64d563741f8c8f9602a7970be783bfcf8"
+    },
+    {
+      "path": "reproduction/audits/prepare_official_comparison.py",
+      "bytes": 13307,
+      "sha256": "c232d1ee65159ea3dc01660f22d1bbde3ea98c5be299ae915ed2c5277702f2b8",
+      "git_blob_sha1": "47688833001aa207eda0ee4e107f29744f726bbb"
+    },
+    {
+      "path": "reproduction/audits/prove_completed_history_imports.py",
+      "bytes": 20663,
+      "sha256": "97a0e49b2b579fa4f0967f9c0d7af25a51c30070b2528d1d89330d29c2e3d481",
+      "git_blob_sha1": "138e81650a2023b14b765600fa5cd405e1e387fb"
+    },
+    {
+      "path": "reproduction/audits/read_live_health.py",
+      "bytes": 4799,
+      "sha256": "e76537365dbc7fec6d6360a2e64b9e2fd89d7e9a0da335068d822ed412899ec0",
+      "git_blob_sha1": "74fe0859fcae1ab240fd407ecf9b1c660da03bd1"
+    },
+    {
+      "path": "reproduction/audits/replay_update_candidates.py",
+      "bytes": 15144,
+      "sha256": "763a445287968822dbd95dcb17171ca2825c55f1dbfce1fc72d9486bb0846bbf",
+      "git_blob_sha1": "d20e561b45a985401048cd928d4f510cafb50d62"
+    },
+    {
+      "path": "reproduction/audits/review_final_locomo_manifest_local.py",
+      "bytes": 10054,
+      "sha256": "a2d8bef13bbe828c378b5ab44f55cd8c7d736ad7a60b5c73535dd6841b68ec04",
+      "git_blob_sha1": "7b7c4599d83a2f078039cb644224524a7db8beca"
+    },
+    {
+      "path": "reproduction/audits/run_official_comparison.py",
+      "bytes": 17980,
+      "sha256": "35dbd3bc57fe0ffc50b9ae1dbb1498928e392a55f8397a5c7cb936e9d791beb2",
+      "git_blob_sha1": "be02dc92b248ea7ec4c52c27767bb5b12ae56771"
+    },
+    {
+      "path": "reproduction/audits/verify_evidence_archive.py",
+      "bytes": 3617,
+      "sha256": "fa6ddd24b459056593c07ba85f69db6653662d5f34832847186d9d0b86cdd798",
+      "git_blob_sha1": "96d7004239d6a397e577ae042872835eadf2424e"
+    },
+    {
+      "path": "reproduction/audits/verify_fulltext_completed.py",
+      "bytes": 7683,
+      "sha256": "39e099a588b2a779ac618307ba3210a5addcd044b502e19d79f534c81b2fb920",
+      "git_blob_sha1": "b09e7fe0eb93ed233cb60b3cadbf85346cd47a3f"
+    },
+    {
+      "path": "reproduction/benchmark_parallel.py",
+      "bytes": 4644,
+      "sha256": "eb32e5665fc1f3e08bd5184395ad10a46678335714c2e575a15030547f00ec58",
+      "git_blob_sha1": "95367859553c7d7912cb269b4605c3b1deddcd3e"
+    },
+    {
+      "path": "reproduction/complete_fulltext_locomo_once.py",
+      "bytes": 47176,
+      "sha256": "a9fe1be7b8c7ad17726e70242dc2a3cc93736fb6b274829c66222157119c8bb1",
+      "git_blob_sha1": "8a140e551256bbf79994575330cb8fa58cc20122"
+    },
+    {
+      "path": "reproduction/continue_openai_phase_v3.py",
+      "bytes": 24875,
+      "sha256": "4d0b5a0ee210080cf04ae9a4664c5324c0d64ed92f4aa4ba80e9a37bf0d67dbd",
+      "git_blob_sha1": "0359c3a6a3cb940b7fe51e42406391ea6d5e7147"
+    },
+    {
+      "path": "reproduction/continue_openai_phase_v4.py",
+      "bytes": 21187,
+      "sha256": "c0e6fe5a94bef535a995a2213f5c9afefbaabfe7ce78a3f643b0d8ceb074dfb7",
+      "git_blob_sha1": "feca2d59cc6661f83d023ffd9dc24287ccd43dd2"
+    },
+    {
+      "path": "reproduction/fulltext_locomo_recovery.py",
+      "bytes": 36100,
+      "sha256": "026112bd30af5d33e501ec51c85cac629c14eba72de6dfdfa7636b7977b00851",
+      "git_blob_sha1": "ecf1ae54a8cd8564cf5a71af82bbc6e91b0ebe36"
+    },
+    {
+      "path": "reproduction/fulltext_official.py",
+      "bytes": 12605,
+      "sha256": "140b39d63ec8aa080024ce5e8c37ea5505c5b7bbe14789d79c5342d6c88fc574",
+      "git_blob_sha1": "3a6efb968e71abdda5b24c71da09ea5501e94d19"
+    },
+    {
+      "path": "reproduction/launch_continuation_v3.py",
+      "bytes": 3588,
+      "sha256": "02ae6764dbb1d6b9ec5e198ed5431b0c70ec088ce41bf996eab19b7082700eec",
+      "git_blob_sha1": "4873383f9c928b35fc050176cae112e39d4dc22f"
+    },
+    {
+      "path": "reproduction/launch_continuation_v4.py",
+      "bytes": 3588,
+      "sha256": "b228b09ed9eab9e527723d0ab3281e0ee36e56a642c1eeebb7c3fc03a118adab",
+      "git_blob_sha1": "657f430af8dc1d778d2f2277bf77ef54142b715f"
+    },
+    {
+      "path": "reproduction/launch_full_phase.py",
+      "bytes": 7734,
+      "sha256": "6c3449bd3a8ed27590ff17959e3eaab9a61df1798cb86f3726665414afeb96ff",
+      "git_blob_sha1": "9eddbabe4805298a0e845ffd5776f1726886686b"
+    },
+    {
+      "path": "reproduction/launch_fulltext_baseline.py",
+      "bytes": 3522,
+      "sha256": "04e46da6359e5bfcd25d949399b2f944107353077fae7941ee1c99a497862939",
+      "git_blob_sha1": "6a421b4086b3a973d6dbf10a9e320706820335d0"
+    },
+    {
+      "path": "reproduction/launch_locomo_baseline_campaign.py",
+      "bytes": 6727,
+      "sha256": "abad72f7aa42846a0b4ea8c8dba88b7dae9c5459c7935714de3c63c59f17ac73",
+      "git_blob_sha1": "26b2e054a7b8f2bdfc620774c110bcb5efdacf67"
+    },
+    {
+      "path": "reproduction/launch_locomo_baseline_campaign_v2.py",
+      "bytes": 8885,
+      "sha256": "c4e0793a495b07d96ba7d314c8df776e63a907793584eaa03dd2384e5eb87acc",
+      "git_blob_sha1": "92d3ea68a923a9d3185ffe4c09adf550e98d20bd"
+    },
+    {
+      "path": "reproduction/launch_locomo_pilot.py",
+      "bytes": 1935,
+      "sha256": "ea16d5d828e48e80be49573f090d13873de7b1df239e923adeb9baaf8d6a2d82",
+      "git_blob_sha1": "9e78bff07c12aa91744688e855656fca3f9bf209"
+    },
+    {
+      "path": "reproduction/launch_naiverag_baseline.py",
+      "bytes": 5982,
+      "sha256": "4b55540f67bf88ec7eabe541a6cc3018ab1bb93f41b15accec594775c116d269",
+      "git_blob_sha1": "42e254cd39b179052f23f0f693f2d7b2e8492cd5"
+    },
+    {
+      "path": "reproduction/launch_naiverag_recovery.py",
+      "bytes": 6127,
+      "sha256": "8333570ed9c4f0229cfa85ddf1c8dade299c21d8d803a5dc4a7c1cfe013821da",
+      "git_blob_sha1": "5f508f343cf41b73b939f088f6ced666fc986012"
+    },
+    {
+      "path": "reproduction/launch_pilot.py",
+      "bytes": 2301,
+      "sha256": "c21ca07ecc19feaac967f185fc491f63ff385dc96de3ad4cf07544d9dae7d6d1",
+      "git_blob_sha1": "6b14c2212a8fa0c15916bcea38869411c6a2e4ce"
+    },
+    {
+      "path": "reproduction/locomo_baselines_official.py",
+      "bytes": 32143,
+      "sha256": "65ea643b7de74fc736fecaaf03aa0b68074cca75db814ae3c12be6f1f9c2256f",
+      "git_blob_sha1": "814fe5379db4db31f91ac5ca2c2dddb65498614f"
+    },
+    {
+      "path": "reproduction/manifest.openai_first.json",
+      "bytes": 23483,
+      "sha256": "fc36d62dfacf1c79e1f810ba1a4d8f57fa27b4bb6cdd300365c39a8360a2baa5",
+      "git_blob_sha1": "3f815a53a8af73cabfc5c445235045667ff0f7c0"
+    },
+    {
+      "path": "reproduction/manifest.section5_2.json",
+      "bytes": 32228,
+      "sha256": "0376b4e009a9dc1e6cd795e60bb0b5d1b6c887526d655bc127cea86ae3c805c6",
+      "git_blob_sha1": "6452dcdd7e14f477407fcd988a247334f60d209e"
+    },
+    {
+      "path": "reproduction/naiverag_official.py",
+      "bytes": 16691,
+      "sha256": "4d8798e7437aac1b93ab8eac534f9531b5b122fdcf5fbbcc690695f3d5d19284",
+      "git_blob_sha1": "5fcbdc05b14b6c41d849a3e5c8b41f95f160b964"
+    },
+    {
+      "path": "reproduction/naiverag_recovery_core.py",
+      "bytes": 43442,
+      "sha256": "3dd1b8d209a6daedf25078a82261d357f21e28fc80f529f0d80e1d4a068e9ef9",
+      "git_blob_sha1": "50e2b2873e46853f810f8a09efb44aba871e8ee0"
+    },
+    {
+      "path": "reproduction/prepare_assets.py",
+      "bytes": 3387,
+      "sha256": "c72ec91eaf7ceca031c6af95d2569149e163449bdffcfc1e0cb6286aa2092547",
+      "git_blob_sha1": "50ebdf66caa7ae84820e517b40467068a7078ffc"
+    },
+    {
+      "path": "reproduction/prepare_locomo.py",
+      "bytes": 2109,
+      "sha256": "987e1f3741067b52bfae0510fcbe7a9197c813eb3887c2a4671408c3cd05848e",
+      "git_blob_sha1": "b9d3df95ce8f0a711eafdfa55fbaccc83d2b3676"
+    },
+    {
+      "path": "reproduction/run_fulltext_baseline.py",
+      "bytes": 28815,
+      "sha256": "10cc57fae6e16e4160c9b37332cee0160b2e093b6c620980605f0c63c9868015",
+      "git_blob_sha1": "2ee023ef9fdd0e49956331113370f7a20e7186fe"
+    },
+    {
+      "path": "reproduction/run_fulltext_locomo_recovery.py",
+      "bytes": 27636,
+      "sha256": "2a7450e0f9c266aed0ed55a03dad98e1c1310469004129f933cb39cf67578a33",
+      "git_blob_sha1": "676a7ff78a64d1efd94d53ceaabe6d07924203d6"
+    },
+    {
+      "path": "reproduction/run_locomo.py",
+      "bytes": 41897,
+      "sha256": "ea6f42176cef145b3d5ad53d476a165dcf9e89b48b988964232d56c7a00bd809",
+      "git_blob_sha1": "72a5703d32d3464f8bb0da4e410dca85bd53d3ff"
+    },
+    {
+      "path": "reproduction/run_locomo_baseline_campaign.py",
+      "bytes": 49107,
+      "sha256": "47230db9b663bad24e93c8a5afe3becbe91ab5bc953d7f3d4016d2cc27cc6f35",
+      "git_blob_sha1": "1b2f90db5837de4016615a6bd87dc4e78715a5b6"
+    },
+    {
+      "path": "reproduction/run_locomo_baseline_campaign_v2.py",
+      "bytes": 17764,
+      "sha256": "fbda220bfc7dd462f3cbafac562ca1d7d737c402a932997c81cd5880e6b9b345",
+      "git_blob_sha1": "490d5891abedb08ef0c4f7f75b389d9ac1dec9d9"
+    },
+    {
+      "path": "reproduction/run_locomo_baseline_worker.py",
+      "bytes": 32019,
+      "sha256": "57fb5b0026c6b5a62fa5e908f64953eead3f7588b638ca3feab7fbe591c14b1a",
+      "git_blob_sha1": "b490eaa811b4444354e29f22e240c9b79447ffb3"
+    },
+    {
+      "path": "reproduction/run_longmemeval.py",
+      "bytes": 41331,
+      "sha256": "215a3711380006d189ef1c58a3e8226bb54c51352cbd9054b13b16df02d18e30",
+      "git_blob_sha1": "223ea1ef9fd1210a04ff58e9e748c604fcb4d151"
+    },
+    {
+      "path": "reproduction/run_naiverag_baseline.py",
+      "bytes": 36467,
+      "sha256": "b1a8dcfc296407591c1ff341fdfd7feaaaa66ebe2c378637267e922c6a8c2e72",
+      "git_blob_sha1": "172951bea35879cd64bbbfb92be011ec5d5654d6"
+    },
+    {
+      "path": "reproduction/run_naiverag_recovery.py",
+      "bytes": 22903,
+      "sha256": "7b834182cac6de1fa0c4066cd7993c24d34635c94321e838d8bd8eea85f3c093",
+      "git_blob_sha1": "beb0ab45c5ee87667759ca0b879e2d244f8c06ae"
+    },
+    {
+      "path": "reproduction/run_naiverag_recovery_worker.py",
+      "bytes": 12296,
+      "sha256": "9358474f429691cdd6f14c8789e463302ee98b0185926c13e4fb308d87194c1c",
+      "git_blob_sha1": "989b255d44f58aad4ff2e7304ed697536bada9ba"
+    },
+    {
+      "path": "reproduction/run_naiverag_worker.py",
+      "bytes": 30354,
+      "sha256": "c4c5e6732fa2e3fa0c3e534ac37c0fed065118708a40da32d7630b65586c750a",
+      "git_blob_sha1": "7e5abbd72b6f62d4f9731f35d90745ec2f216ada"
+    },
+    {
+      "path": "reproduction/run_official_compatible_adapter.py",
+      "bytes": 20044,
+      "sha256": "94ccf1e77466866eec2afd03dfaae1280d7e3e884cdb4ec15cf091a8f9bbf30c",
+      "git_blob_sha1": "c99f79bc65056bafe4456c0a1dede378a41c7a55"
+    },
+    {
+      "path": "reproduction/run_openai_phase.py",
+      "bytes": 41952,
+      "sha256": "8b3d27e6575445afe1f1e175d104b6801878946532f30f873d05ce43f95ed7f4",
+      "git_blob_sha1": "ba98736e793be01cb9e436b87ecfa04a90c105d2"
+    },
+    {
+      "path": "reproduction/smoke_local_models.py",
+      "bytes": 2887,
+      "sha256": "5b0fe8f0cb511ce6735b6ba3083d7625d06826c6fb624a60e94b286949cc4e74",
+      "git_blob_sha1": "b6b20aed385438b845c954300a7d828cfe3da288"
+    },
+    {
+      "path": "requirements-baselines.txt",
+      "bytes": 182,
+      "sha256": "fdabf7fc9378a3d634ce5c2714d502c226f3839a3421a4fc64ad7cbe6225b40a",
+      "git_blob_sha1": "44e12844920ac7b85bd3b51004c8e51b92eef625"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 14,
+      "sha256": "26db60f3749b2d582ef13e54530725d1038086c5b72953678670871c2b85e15a",
+      "git_blob_sha1": "e96a830ac9864a951dd4ce54a9167e1039cbd199"
+    },
+    {
+      "path": "requirements-fulltext.txt",
+      "bytes": 103,
+      "sha256": "c900a87297e234aab958747e769931418165c32d65ae031128e85f0d1cb16b5f",
+      "git_blob_sha1": "523f42315656ef95500794ddb23901a9b022d3f8"
+    },
+    {
+      "path": "results/paper_result_targets.json",
+      "bytes": 5531,
+      "sha256": "6d780808c672bc5240486969c99fff2b229ebb8d616ca2a4e951e438e8293170",
+      "git_blob_sha1": "13d0f0c1912427d7ea9dc7671d80f0fa160cfed2"
+    },
+    {
+      "path": "results/results.json",
+      "bytes": 41254,
+      "sha256": "2071f76f43bce09f04d761535bb75f5518bcd1b15a10592067c8ec7bd55dac4d",
+      "git_blob_sha1": "b11bec6a3eb2f6e50165cb453d59dae7b249d068"
+    },
+    {
+      "path": "scripts/prepare.py",
+      "bytes": 3953,
+      "sha256": "397d7701d4977083d7fbfed277b20b0bf92fed5badc24a26ec5827a037c8e1c7",
+      "git_blob_sha1": "6dc9e1ae084467dc0324b79ebd7bb84f0f7c3d02"
+    },
+    {
+      "path": "scripts/public_assets.py",
+      "bytes": 847,
+      "sha256": "3bbd14d018f71accee5a62b3cc9aaa09d7564fd23abb07de10cf936c87a2e85f",
+      "git_blob_sha1": "36041ef7ac3ea3cd4be10262f5224fcaaaff5628"
+    },
+    {
+      "path": "scripts/run_baseline.py",
+      "bytes": 23812,
+      "sha256": "c0f42e314bca148d4229239aab23302d1984d8ae3f554332b7f301affdb26770",
+      "git_blob_sha1": "b13a8b011fc6ba8205fe93a066f2ab915140820b"
+    },
+    {
+      "path": "scripts/run_lightmem.py",
+      "bytes": 5132,
+      "sha256": "dc2a6618d28706daaf53159f7d219de32868ecc4120fc68f6c894ddc2c36f68f",
+      "git_blob_sha1": "7d64d372b48a950e1e599a67dbde87a42f1ec366"
+    },
+    {
+      "path": "scripts/show_results.py",
+      "bytes": 939,
+      "sha256": "8b979dd856e3f032328d63fa01ff34ad4a3d97cc0036c677ad38d4072206e160",
+      "git_blob_sha1": "529f32350baef1f6286dae4bab6013856314875a"
+    },
+    {
+      "path": "scripts/verify_sources.py",
+      "bytes": 1193,
+      "sha256": "a158db807f522767a8b24001126f93312fc22b56856aa4b9ad7d984cdf343234",
+      "git_blob_sha1": "4306229a2eb1d8ba5907508ffa1e4c43ce68791a"
+    },
+    {
+      "path": "tests/test_api_global_budget.py",
+      "bytes": 12846,
+      "sha256": "fe8793d11a6b926a228e7df151bfec0b4cebfb2154dca37d2314226c9b77491f",
+      "git_blob_sha1": "659464267b16da09d7e8184ca1de5dc4d31f4494"
+    },
+    {
+      "path": "tests/test_api_meter.py",
+      "bytes": 12007,
+      "sha256": "fd30219282947beef5eb16f7c4ebc3215d473831f589f47703f8a5f7315ae8a6",
+      "git_blob_sha1": "be23aff45bdaef5c1028be84c645ccd224910e93"
+    },
+    {
+      "path": "tests/test_archive_completed_run.py",
+      "bytes": 15703,
+      "sha256": "e9db453c43b38bea571b7d064d895f8742f8850e4c2806993c734e706a891b71",
+      "git_blob_sha1": "e4367e18515d0796837a73b62017195237baa4d7"
+    },
+    {
+      "path": "tests/test_bind_locomo_final_source_plan.py",
+      "bytes": 4641,
+      "sha256": "87ec7783a95a3adc793b62a30802005ce0afce579fbb02d2b99f551ffd03ecd2",
+      "git_blob_sha1": "06560060d6439515fb076804c67a07fc8ae50cab"
+    },
+    {
+      "path": "tests/test_complete_fulltext_locomo_once.py",
+      "bytes": 23355,
+      "sha256": "d1990a68e1922b2716141d719f473ed7406a4104f1ab2ee98aa94400fac1a5c8",
+      "git_blob_sha1": "a7e23f437fe88fde1e3c7b89933c99682a1bee4e"
+    },
+    {
+      "path": "tests/test_fulltext_locomo_recovery.py",
+      "bytes": 38174,
+      "sha256": "6f15b0451bcb5a4cf46f2b94259a5ed96c4196bf0d9bd957c0a3d15bfcddf01f",
+      "git_blob_sha1": "99f166fea86a859952bd109a6fc787e7f7b1db44"
+    },
+    {
+      "path": "tests/test_fulltext_runner.py",
+      "bytes": 14548,
+      "sha256": "318bf996a3faa05759e521d390831c645d800a4b38466e7d2cee42ffb83ecc65",
+      "git_blob_sha1": "0767cff5f5831f33b27b862db65d1194bf5fa498"
+    },
+    {
+      "path": "tests/test_locomo_baseline_runner.py",
+      "bytes": 37700,
+      "sha256": "9224c2b6097308aa1927fc62730a795d560863101a29e98d72c4d52768f7685e",
+      "git_blob_sha1": "c4bd327b532fcd74189cc8b3694fd0c53e99345a"
+    },
+    {
+      "path": "tests/test_locomo_runner.py",
+      "bytes": 21133,
+      "sha256": "e0735879023897fdf96466be3b2ffb8d5ccbb36c784cdc7b5b66dae0ba956100",
+      "git_blob_sha1": "e8f026a5468f7dbdbbf8c81db5ebdab7b664760f"
+    },
+    {
+      "path": "tests/test_longmemeval_runner.py",
+      "bytes": 15097,
+      "sha256": "38e022178008ff3cead159fc82b32734b0893fa38f9c7aa581459253c513c4da",
+      "git_blob_sha1": "76a795e3937fc75e36050a6b475eaae2343ec5ab"
+    },
+    {
+      "path": "tests/test_naiverag_recovery.py",
+      "bytes": 22632,
+      "sha256": "fe78cc540c7ff857f835c0fc6c5fbd342fe9d7750875f8e0bc7a79f4ba597a62",
+      "git_blob_sha1": "28fbe91de46e46614d528c05944d5d50493f1fc0"
+    },
+    {
+      "path": "tests/test_naiverag_runner.py",
+      "bytes": 39610,
+      "sha256": "78abea036349124bdd21c4380aff6ec54ccfdb966cf3a98a765d51ebf4befb7a",
+      "git_blob_sha1": "99fff0fdcb190643ce683e08b3d0b7977124c3b7"
+    },
+    {
+      "path": "tests/test_official_compatible_adapter.py",
+      "bytes": 13865,
+      "sha256": "4f48af37e45fffa11575fee74a9da7c2770b7a723ab9798408f7656c5906e08e",
+      "git_blob_sha1": "7627635b1a6068ec82e9f7dceffbcdede5f7cbea"
+    },
+    {
+      "path": "tests/test_openai_phase.py",
+      "bytes": 28019,
+      "sha256": "b2a405cb8758e237ecb1bc47d3873b1e417c35072d1a156f80d40225c6b2c904",
+      "git_blob_sha1": "bbd748ea6fb3a4f3e352d3986e17773dbf07dd5b"
+    },
+    {
+      "path": "tests/test_prepare_lme_backup.py",
+      "bytes": 15427,
+      "sha256": "38df62e3986bc146607bed7d5ed4dc3460e4d5912f26a18cce670c72672eccb3",
+      "git_blob_sha1": "f3a7e132fb8890d7f829f624e5fe319698deb246"
+    },
+    {
+      "path": "tests/test_prepare_locomo_backup.py",
+      "bytes": 18739,
+      "sha256": "1c4dcced9c3b7cfb928c5e8140ace4bb8c724d71324652012feb31f34e4bde94",
+      "git_blob_sha1": "7bc03517b8af073d896e33c624978fb7aa1b1391"
+    },
+    {
+      "path": "tests/test_prepare_locomo_final_backup.py",
+      "bytes": 11861,
+      "sha256": "f4248efe08d2bc9bdd27a0777b45fe9d991a9b5dc24dc95e3ae3784a01903fce",
+      "git_blob_sha1": "d2e71bfe585df45b4092970098608ff18a5666ac"
+    },
+    {
+      "path": "tests/test_prepare_locomo_recovery_backup.py",
+      "bytes": 8941,
+      "sha256": "36912726596f2ae66b5b37761e8104b5e740039a7911bcf0a4faaedbbd1878b2",
+      "git_blob_sha1": "cdcaad4d04d006f7e96685ddfccd859ebddb8c57"
+    },
+    {
+      "path": "tests/test_public_assets.py",
+      "bytes": 5070,
+      "sha256": "9bf3483aa503e18e2767ea215e770561e6d7ede934358bc10f572546d1a6a3dc",
+      "git_blob_sha1": "6800ae14bfecb93be09fcd06368ae0bc45dc52e0"
+    },
+    {
+      "path": "tests/test_public_baseline_entry.py",
+      "bytes": 13486,
+      "sha256": "43ce43ceac7ba0248f74bd4b8be68eefe8253ad63efa407170ad96c8351ca7cb",
+      "git_blob_sha1": "40c442205f347c9b5ac35811e42a83420168e266"
+    },
+    {
+      "path": "vendor/LightMem/LICENSE",
+      "bytes": 1063,
+      "sha256": "5ec1877dbe08c6d6ee2213e44a64bc011bd21819b50b4172e3bca4acab4bf4e8",
+      "git_blob_sha1": "a74edb935f1ac13503d2548067011b5022f70210"
+    },
+    {
+      "path": "vendor/LightMem/README.md",
+      "bytes": 41441,
+      "sha256": "15baa878856a0a612663005171c89a21a787ccccf2c513127f094895500224b3",
+      "git_blob_sha1": "d8ee15a351d2f765eab6311713f4f56918fee86e"
+    },
+    {
+      "path": "vendor/LightMem/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/experiments/locomo/add_locomo.py",
+      "bytes": 28486,
+      "sha256": "e61fc3b2519f69ca8f981bac4721184c3e1bb44a3ec317c409becf1e48aa5742",
+      "git_blob_sha1": "897838636f0a22e6df5a91b66a1e2a2a5b74a922"
+    },
+    {
+      "path": "vendor/LightMem/experiments/locomo/llm_judge.py",
+      "bytes": 5706,
+      "sha256": "753889df01f381980b1d96a4aab480b5ff8b0919e0e0ac7092bbf828bdfe1dc6",
+      "git_blob_sha1": "ba207c78b43553d17c3145169c8181e3ae9fe4d7"
+    },
+    {
+      "path": "vendor/LightMem/experiments/locomo/prompts.py",
+      "bytes": 30083,
+      "sha256": "b4f1dd70d05db9adc16bc5199e827f7668f56ad91ef4d0a7a683b5d01c8d9f06",
+      "git_blob_sha1": "5d90e8fd242b1927234bdb73aff1105acddfe4f7"
+    },
+    {
+      "path": "vendor/LightMem/experiments/locomo/readme.md",
+      "bytes": 10233,
+      "sha256": "34eba77fed0438614c4c82822fcc45680d08a958296dc5dca3e9bef55ea724d8",
+      "git_blob_sha1": "3f182a5c945cb716697f5287ec60ab2cdd68f3c0"
+    },
+    {
+      "path": "vendor/LightMem/experiments/locomo/retrievers.py",
+      "bytes": 6493,
+      "sha256": "c0b4b7db7cde82f85ac1011f1f1c1269d9d89dcb4d2da7cd4e28716cbee9462d",
+      "git_blob_sha1": "940bd2a1bc307ee7cac246b1836c0c5e8d7a41a7"
+    },
+    {
+      "path": "vendor/LightMem/experiments/locomo/search_locomo.py",
+      "bytes": 31519,
+      "sha256": "ffaa9e8d6e18d7e37b24fd63b1fc686f93d406270a77c3f02df3cd02356cc313",
+      "git_blob_sha1": "4f4acc71c8e71e594b5314307cecb9d70dc13c39"
+    },
+    {
+      "path": "vendor/LightMem/experiments/longmemeval/offline_update.py",
+      "bytes": 1337,
+      "sha256": "6ca36b7be3c85082e52224f8f0fedbd265c961983aabdb8ed5dd7580bbb76d24",
+      "git_blob_sha1": "65b2007d2fd8b0af3b603c0fcf708a79a91150bd"
+    },
+    {
+      "path": "vendor/LightMem/experiments/longmemeval/readme.md",
+      "bytes": 3151,
+      "sha256": "c0c5a61566ecc38a18eae996017e26f32609d4423d9e020efdc591f717513c73",
+      "git_blob_sha1": "7692efc3415a9caf39ba6a747b2e9911b483197f"
+    },
+    {
+      "path": "vendor/LightMem/experiments/longmemeval/run_lightmem_gpt.py",
+      "bytes": 9914,
+      "sha256": "7c279c7d8cae0a49ae86bb2af439402eb99585490a43c4001a9702b4f86e1f31",
+      "git_blob_sha1": "3460941ffe39d615cebb2596dd7b86c102debe32"
+    },
+    {
+      "path": "vendor/LightMem/pyproject.toml",
+      "bytes": 2698,
+      "sha256": "632334023335283070abb2eebfc5bece3eea11387724eaccb7aeda40732b97bb",
+      "git_blob_sha1": "86429e933cb584af6c8afb6ecd1208df4a4a758d"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/base.py",
+      "bytes": 5548,
+      "sha256": "86f4bc3f954c4870e86c012414d2e18901f97c1fcbb9813801a11d619487e09e",
+      "git_blob_sha1": "9f76537d45aeb3d78a8b50ded77531f096771949"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/logging/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/logging/base.py",
+      "bytes": 4899,
+      "sha256": "5f76529db8fc33f9f3aee4bdf00c0c5708bfcd19235558218a56584bbec917c3",
+      "git_blob_sha1": "5f96001e694b0f874a4cd662efb404e1453274d1"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/logging/utils.py",
+      "bytes": 4633,
+      "sha256": "d2e933a1a42a2cf46fd35aa06132c6dec91c22c3296b000a4aa4fe883f149e22",
+      "git_blob_sha1": "b9c64b185535f17717b91b1bf9513a5ee8e49e05"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/memory_manager/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/memory_manager/base.py",
+      "bytes": 1342,
+      "sha256": "78826d5135fe5f2b56a71f0e0ecebc4d6663aa91fe220985d3d8412c278c440c",
+      "git_blob_sha1": "b218c0b0f4e24bfe1b6d9768979659bf231863e7"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/memory_manager/base_config.py",
+      "bytes": 2586,
+      "sha256": "8bcd553c252a7a5482cbe273c08918a629e3f527f76cd5ab0188f2640627f82d",
+      "git_blob_sha1": "7c57979823036f13c835b3825a284309a45194ae"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/multimodal_embedder/__int__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/multimodal_embedder/base.py",
+      "bytes": 788,
+      "sha256": "12ab022dcf7b1d409acc96484d16e7c67889942b9b05c487a393d7d8edd8f4a6",
+      "git_blob_sha1": "f661ee9512daf525426e05cbc570811b07f4a97c"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/pre_compressor/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/pre_compressor/base.py",
+      "bytes": 1994,
+      "sha256": "fe9b0a21f495a8892cf6c478949457eaa8d27cfeb8253958c67a1ee3f70e1341",
+      "git_blob_sha1": "523bc3a8a292af540e61c9dd115a7af65d743f1b"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/pre_compressor/entropy_compress.py",
+      "bytes": 1052,
+      "sha256": "e5cb4d2ea611d7435eb059941b68fb8b690314902c9b720b96ee051265131a1a",
+      "git_blob_sha1": "c7d229a3df2946b71181e748ba0aa6c10c02d3ac"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/pre_compressor/llmlingua_2.py",
+      "bytes": 2403,
+      "sha256": "5547b167e2caa320d7b2a65fd0e9c294cd1bcbab16844787c36b687c113de79d",
+      "git_blob_sha1": "0c9abc7738176f6485b43fcb7d0aa41b2d0c501e"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/retriever/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/retriever/bm25.py",
+      "bytes": 2033,
+      "sha256": "a7c45ceccaf898e71d048d2ba824d9af5bac80bafc5d356c7d9bd6460f028066",
+      "git_blob_sha1": "156818d35b19b65e1ecb528752f352bc4ed480ad"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/retriever/contextretriever/__int__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/retriever/contextretriever/base.py",
+      "bytes": 754,
+      "sha256": "cafb2e9f828cbe98f4e398c8e00e2875ccb16d8d9846764472506ca5363277d9",
+      "git_blob_sha1": "d718aa7fe5fcfc64f40fe0b4168224836a58bd97"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/retriever/embeddingretriever/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/retriever/embeddingretriever/base.py",
+      "bytes": 1697,
+      "sha256": "774d62e384223562f29453afb86c51c9006cbe3bc12cea72c030bd7c63e78729",
+      "git_blob_sha1": "80b2116b80eb2c0de3d218ae208605fc38764629"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/retriever/embeddingretriever/qdrant.py",
+      "bytes": 2141,
+      "sha256": "565484cfe1341a8e614e902fda245780e0eab507d3eefdb00654ea03676a13f8",
+      "git_blob_sha1": "b217ed0adc22424c33fffd1e544e6506c7ee7baa"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/text_embedder/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/text_embedder/base.py",
+      "bytes": 1262,
+      "sha256": "c4bf55583f3710245e2302232ecbdbb2b7dbf95b2b183f0bc7fe92f72c9ebd12",
+      "git_blob_sha1": "b047d273d790667aa580ab815c5ff538cb355bfd"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/text_embedder/base_config.py",
+      "bytes": 400,
+      "sha256": "94cb206d7910df3243fce3a72c64df1f3aea050ebcbfce72fcc2ab96f783fcc4",
+      "git_blob_sha1": "a15c243c00a731e13a724beb96d4d16fa641e66c"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/topic_segmenter/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/configs/topic_segmenter/base.py",
+      "bytes": 898,
+      "sha256": "8d6614866bf386cd506a7acc5af127e4a84f3461918579e24307bc75a3be0eaf",
+      "git_blob_sha1": "1ef078394ba9d53b63d58789f4898c18b2750e5f"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_buffer/sensory_memory.py",
+      "bytes": 5393,
+      "sha256": "7c55397cf2bcd83c0747a4f0139e5805cbcac1a2b0d47521cd01bdf952cef9fc",
+      "git_blob_sha1": "c030f166475ea7e2faeda7577b4b7538af994bae"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_buffer/short_term_memory.py",
+      "bytes": 2280,
+      "sha256": "eab5f40e1c38e54fa782f216d1da2a62b80aecc8ce49fd7c7f57bd92c09a9efc",
+      "git_blob_sha1": "2bfe20106325b7d7929d51efe82118f2eebd7674"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_manager/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_manager/deepseek.py",
+      "bytes": 13333,
+      "sha256": "01ae0a6151800ab0cecce8b97db5efdd2ea362aae7d1399fd1a63dfe159f3596",
+      "git_blob_sha1": "0d6715b296b7f28ce47b9ff81ceebc0364491025"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_manager/factory.py",
+      "bytes": 2419,
+      "sha256": "f63b26f685d997e2d4ddbb4894f4deb76424401eab392d76f180601276a5e9c6",
+      "git_blob_sha1": "edcc890c47789f4601e3ef4a30ce1a24e8c6f55a"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_manager/ollama.py",
+      "bytes": 12624,
+      "sha256": "8437e9f0ee9a9598d3f4cb95d5e343997a6aacecf03533babafda8a6097eff72",
+      "git_blob_sha1": "ed54e6415df3a7a941766df9b094ea9340a25b19"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_manager/openai.py",
+      "bytes": 15596,
+      "sha256": "91c9c65b7ec46c45453b36993824c6a863ab1ec362a06d3f24110ef9dacc984a",
+      "git_blob_sha1": "684e66fd05572ef053562943ac292e54c9e8dd46"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_manager/transformers.py",
+      "bytes": 12200,
+      "sha256": "3a98fab7f297c8f694dd77e9e885827b4e77ee29263f902d31fc1fe3549f6218",
+      "git_blob_sha1": "b60d93e449010aa10c8939645f08bd0f665cd61d"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_manager/vllm.py",
+      "bytes": 12740,
+      "sha256": "3e8eb80a4b40c95f8b8502b3020a75aa9be27e68c23c5375c6dd6ad9eb2b610b",
+      "git_blob_sha1": "4f4268d1ce0d43508d3a1ab73d6e08de27357923"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/memory_manager/vllm_offline.py",
+      "bytes": 13222,
+      "sha256": "68a91ed7fc22b7c1d38be408527a7c37d263b1fedf247c61057a7dc0a2cf74cd",
+      "git_blob_sha1": "bcaf998df300d248d389e3df0ffbc956c0ee9703"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/multimodal_embedder/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/multimodal_embedder/factory.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/pre_compressor/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/pre_compressor/entropy_compress.py",
+      "bytes": 3670,
+      "sha256": "1ef8e5622ccdbee77a687edb7f267d0dc13b3d0df2e110d4bb2c2469b986733c",
+      "git_blob_sha1": "a227969fe6646b0f6f3fcfd7cb7b6eabb5cf2cd6"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/pre_compressor/factory.py",
+      "bytes": 2136,
+      "sha256": "5d55035f45d74f4a9f8ea5d67c44b9285dcd4e26be7267cd8616d3dcc05e0035",
+      "git_blob_sha1": "8e4fef6e9e77abeae192105006772283bfae9e6b"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/pre_compressor/llmlingua_2.py",
+      "bytes": 3874,
+      "sha256": "828d376df5e05e192b37c924dcce72d39c30d2fef4d0b91a0d2d1d6a6fc19d61",
+      "git_blob_sha1": "daee4f5f015c793daa019e229366797a00aa29d3"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/retriever/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/retriever/contextretriever/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/retriever/contextretriever/bm25.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "git_blob_sha1": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/retriever/contextretriever/factory.py",
+      "bytes": 2103,
+      "sha256": "e11ba32dab349ff2002bf613492beb462cd2240c687a646238dba4c8f0793b11",
+      "git_blob_sha1": "82f3d706efd739beaf3480dc34cbe946a5ad2347"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/retriever/embeddingretriever/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/retriever/embeddingretriever/factory.py",
+      "bytes": 2067,
+      "sha256": "a10b000ce774e3bf94d8cd1b813a557b16126110e7422900c385b49c2a93e31e",
+      "git_blob_sha1": "3b6b79312bb72a703380dc6c4133d15c5957b611"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/retriever/embeddingretriever/qdrant.py",
+      "bytes": 13552,
+      "sha256": "09704ee891894745c061ce522db34fbac43e7953a7336d5edf428246b443ab70",
+      "git_blob_sha1": "b586e9b7bd1ec5fe325555ad6fafa3ab8fc5b1df"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/text_embedder/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/text_embedder/factory.py",
+      "bytes": 2131,
+      "sha256": "b053ff2f132159a326bb4b6f7680a0c5232c611c16a9333f7c48e39e3a992477",
+      "git_blob_sha1": "57e7504c4686fada624e4f147a52d64a5d1a454e"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/text_embedder/huggingface.py",
+      "bytes": 2331,
+      "sha256": "0abb0c4708ed7cd745df89ec31ad356ff76354d579379b7efee2fb3d229d7f53",
+      "git_blob_sha1": "67257a91ed3c0e6397bc778db755a7325a57c646"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/text_embedder/openai.py",
+      "bytes": 1894,
+      "sha256": "c59421ccb17e4914e780f9c717fcb7eb231f744be9fe060cd4b139ab0b1c4008",
+      "git_blob_sha1": "05be9171e39ddfbcfb93f8c4354b62d63fb67919"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/topic_segmenter/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/topic_segmenter/factory.py",
+      "bytes": 2131,
+      "sha256": "2eb28a72bf0a6ce28803e9ca2273a32dbcfe326c79adceba6dbb8909488695f3",
+      "git_blob_sha1": "4c4fd4a86a9d198e139f5acc8bb07554ccd58c3f"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/factory/topic_segmenter/llmlingua_2.py",
+      "bytes": 4428,
+      "sha256": "613aca293b36f4c9f91c47499791ddec8813da94a921f87671d55097aa82d037",
+      "git_blob_sha1": "841c176425b0e7234ab374b93d62213ca093247b"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory/lightmem.py",
+      "bytes": 43722,
+      "sha256": "93c9f5167610e609f4d27dd392f6507d3f408b7a7e51bee2db8488d8e46c3528",
+      "git_blob_sha1": "3fa230b00972494c1e86219615fadab7591ccc8e"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory/prompts.py",
+      "bytes": 23526,
+      "sha256": "973a818117496981fecd8a6dde46484fce1568a2cf2777897e27c6dea7b70a0b",
+      "git_blob_sha1": "36fbacaf52c392bcb418aabbef908c5730170f51"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory/utils.py",
+      "bytes": 34697,
+      "sha256": "0ffe3b9e4828d25be0953629e166f5973a348ed24bece864ed4a92e012ee2e7c",
+      "git_blob_sha1": "ccf20674cdeb198a9b4d93e42b20130bf2dcaf0e"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/envs/rag_requirements.txt",
+      "bytes": 29,
+      "sha256": "89482714159970f0d286aa1e659b549fc57f9b5d2ce87a86d5e260ddfa0cca31",
+      "git_blob_sha1": "8c94978754d02d197b223ec8aea9513c356cfef8"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/inference_utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/inference_utils/operators.py",
+      "bytes": 4139,
+      "sha256": "4ec4010e6da962d2bf8062456bdeffa8fe15936cd36108dcbc2beb1fab616e8a",
+      "git_blob_sha1": "d24c2ea4a5c88e0a9482223e9f12f9f70fa6d425"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/inference_utils/prompts.py",
+      "bytes": 12297,
+      "sha256": "11576b65bf71b44bd131ce40f4ddd43434ae17f08544ea5f22b7cecea0e06763",
+      "git_blob_sha1": "457490cfb3c9ef6d7eac1f2bca00e28b799bc88d"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/__init__.py",
+      "bytes": 6316,
+      "sha256": "ee109865390022bae5bf4e3e2411d00f0cd5237974acb7c1e0d9d989e6f5b592",
+      "git_blob_sha1": "9e7d970cdc0310ee7935bb10f81c8626b262834a"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/datasets/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/datasets/base.py",
+      "bytes": 16280,
+      "sha256": "12cf8c345d371f46e393456f832ea05915cf6aa420dc5c611e7008c395d97105",
+      "git_blob_sha1": "363df7242a25e0d4553d46680dcde1df8c1f7229"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/datasets/locomo.py",
+      "bytes": 13399,
+      "sha256": "4d0ca7778e57038207cb2324c1fa05d9d6b225812564e14d1ff6257469654f0d",
+      "git_blob_sha1": "64c85095af9989e1efd81b04c7844f3345f254ed"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/datasets/longmemeval.py",
+      "bytes": 5188,
+      "sha256": "da60e12e0ffecac357bb527768f1b8758646e8b7809eedec2e12437489bc345e",
+      "git_blob_sha1": "fb6961207f0b3b481e999f03a21e94c588e96a8c"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/base.py",
+      "bytes": 5334,
+      "sha256": "3fb2efe7b8cda306013efb0da81ed0da19672d8c07b0f6a332d3ba45ead72b49",
+      "git_blob_sha1": "c38289f3947b5ece5515cc78150bdecb4f4ab2ff"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/agentic_memory/__init__.py",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "git_blob_sha1": "0519ecba6ea913e21689ec692e81e9e4973fbf73"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/langmem/__init__.py",
+      "bytes": 698,
+      "sha256": "7af7387c702a9cd8d9895ab37acb17fcbf5606287ce7744bc44b1820a42fc4a1",
+      "git_blob_sha1": "f0080ce1ee703c20490233acf102a81508c614d1"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/langmem/graphs/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/langmem/knowledge/__init__.py",
+      "bytes": 1455,
+      "sha256": "abcc228780632aa445477461a95a45ad5fad61d8739c8140be264fc767a12c74",
+      "git_blob_sha1": "eb5b4b422b3bbd54c02578e590cc40cc775a0d86"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/langmem/prompts/__init__.py",
+      "bytes": 1205,
+      "sha256": "7c727f1d8395f5388a13c097226a3a8410ad4762c87bd2ad2eee46ffe620b0a2",
+      "git_blob_sha1": "7ccf0c4b33a2b504eb972fedea71857ab211a466"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/langmem/short_term/__init__.py",
+      "bytes": 308,
+      "sha256": "d747cd221714890322998d495343eb8b0b99ac521cda61b81002c560957acc6a",
+      "git_blob_sha1": "b9de31a89133050479170bee65e4c8082634a080"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/mem0/__init__.py",
+      "bytes": 259,
+      "sha256": "7a32a3a9970d33d7b40f637f102b53a0331185b4e64cfce0642ac94087c8c182",
+      "git_blob_sha1": "aeb0c70d9c5a96058725819b6b358ea77e4f7e28"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/mem0/graphs/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/baselines/mem0/graphs/neptune/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/full_context.py",
+      "bytes": 10271,
+      "sha256": "cad483d6553731a5ebfcd23ef66f0ad5bf931657552d3a0ba1994ece9c164a6e",
+      "git_blob_sha1": "bbf5da933cd49b59bc99e8c10206e1fd7a730c6c"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memories/layers/naive_rag.py",
+      "bytes": 15312,
+      "sha256": "517515bc28e3faee04ebe343ca7ccaa76c6e997d95f3317845cb7e3e2579d3ff",
+      "git_blob_sha1": "ce9a7aba51fe7d93f71b6f7b718248d8da68576d"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memory_construction.py",
+      "bytes": 20902,
+      "sha256": "1e057286939bba3ba6e07f8196d23839038ef989a0352ad34d2cafbf67612738",
+      "git_blob_sha1": "8b0fc35a2dc17744de8077b3984d3629799eddbd"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memory_evaluation.py",
+      "bytes": 9887,
+      "sha256": "cff03024c6a18dcd3522a977a24b34322f96ce6ae75d517085be13401eddda21",
+      "git_blob_sha1": "144edb9c98301e627910b6724cbde3e101c14d91"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/memory_search.py",
+      "bytes": 7187,
+      "sha256": "7a58b996462083b025def94c74c22b99e337b24cdf1c7b71a2a94bdf576d5226",
+      "git_blob_sha1": "bf182a074f8ac08e13bba0ebe9050a52d3d6f4f0"
+    },
+    {
+      "path": "vendor/LightMem/src/lightmem/memory_toolkits/token_monitor.py",
+      "bytes": 19173,
+      "sha256": "01378cff613e4fb70cdc0a2e655cadddb8755d06b1a8ab51b1ca7c55d5c0eb6f",
+      "git_blob_sha1": "a466aeaa26d7b51e54ce2d949e8f864f197a1918"
+    },
+    {
+      "path": "vendor/locomo/LICENSE.txt",
+      "bytes": 19347,
+      "sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+      "git_blob_sha1": "fe463e0f7888bbf8b82e42d55f5743508ddafb7e"
+    },
+    {
+      "path": "vendor/locomo/task_eval/gpt_utils.py",
+      "bytes": 15800,
+      "sha256": "5fc977375878199735acd28fba5ae6f4d657fa0e000c0d2918a90c07b6035793",
+      "git_blob_sha1": "64d65dfb6e36e710f8bbbffa5e7764380fe97a7d"
+    }
+  ],
+  "file_count_excluding_this_manifest": 212,
+  "total_bytes_excluding_this_manifest": 2256060
+}

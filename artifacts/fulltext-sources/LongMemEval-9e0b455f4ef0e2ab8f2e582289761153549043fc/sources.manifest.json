@@ -1,0 +1,95 @@
+{
+  "ast_proof_format": "Original AST fields without source locations and without empty type_params, for Python 3.11/3.12 portability; original nodes compiled unchanged",
+  "commit": "9e0b455f4ef0e2ab8f2e582289761153549043fc",
+  "execution_boundary": "No upstream imports, CLI, key argument, argument printing, clients, backoff wrappers, generation loop or evaluation loop are executed",
+  "extracted_definitions": {
+    "evaluation.get_anscheck_prompt": {
+      "ast_structural_sha256": "a23cd4aa517e03a99a87bf229b88c2c3e7b48fb387d99f6bf5844c5f3a3ed789",
+      "end_line": 43,
+      "source_segment_sha256": "90413115ed06dd07135f9d9ed53b14238776029eeb1a32a87ccbfbc0e2730482",
+      "start_line": 24
+    },
+    "evaluation.score_parser": {
+      "ast_structural_sha256": "da11f1445c82e1591972297c13d498662f282ef4d58292a08595658bc32d269c",
+      "end_line": 113,
+      "expression": "'yes' in eval_response.lower()",
+      "source_segment_sha256": "7155fd73f520b676b7bfc618189f3670a2cdb3eafadf8518437070c8988027a6",
+      "start_line": 113
+    },
+    "generation.output_length_default": {
+      "ast_structural_sha256": "9859c36e2723253af76e822461f35d9fbe305678a9deb853074d789bda9d3a32",
+      "end_line": 342,
+      "explicit_reproduction_value": 800,
+      "source": "gen_length = 500 if not args.cot else 800",
+      "source_segment_sha256": "3b118c23e6b29cc0f3834365676eb6768ede708e5cc7e72ca21d0352cc3d909f",
+      "start_line": 342,
+      "string_argument_behavior": "Both CLI strings 'false' and 'true' are truthy, so the original omitted --gen_length evaluates to 800"
+    },
+    "generation.prepare_prompt": {
+      "ast_structural_sha256": "e224ad4236d68d89ff25e13aa65f84a01ca0f01955f188087591307846e848fe",
+      "end_line": 282,
+      "source_segment_sha256": "3fca78ab42e06cf9a76019179fd3ba840210662a7e8a25cfe640283d42f59ec9",
+      "start_line": 46
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 15970,
+      "git_blob_sha1": "3490db4f796c14903788ecb3e33f056cab438bb0",
+      "sha256": "c4ff45676683d9e2f7cf7d9099d26426f14635ec110dbb1da818d1019a142573",
+      "source_url": "https://github.com/xiaowu0162/LongMemEval/blob/9e0b455f4ef0e2ab8f2e582289761153549043fc/README.md"
+    },
+    "requirements-lite.txt": {
+      "bytes": 79,
+      "git_blob_sha1": "04284937568b5bf27d60a76aba06773bb01cdfd7",
+      "sha256": "d9d66e3c70fa859855f0fb47f3b3ee39b881d599e27f9b10ba725c7796a9d14b",
+      "source_url": "https://github.com/xiaowu0162/LongMemEval/blob/9e0b455f4ef0e2ab8f2e582289761153549043fc/requirements-lite.txt"
+    },
+    "src/evaluation/evaluate_qa.py": {
+      "bytes": 7436,
+      "git_blob_sha1": "4732f3772b04a2b9069121ade304e6320494abc2",
+      "sha256": "ecce9c4c79dc89d99534ac17b383a5cbb5b9f0c69ee98adaf0684742e3d95251",
+      "source_url": "https://github.com/xiaowu0162/LongMemEval/blob/9e0b455f4ef0e2ab8f2e582289761153549043fc/src/evaluation/evaluate_qa.py"
+    },
+    "src/generation/run_generation.py": {
+      "bytes": 21608,
+      "git_blob_sha1": "8e9e0f25b804d3d0afbadc9619264b0c7a275dc0",
+      "sha256": "4f1eb3c69d7ad40f04065b9c0bc86f6582441018fc6ff751d162d66c95baf672",
+      "source_url": "https://github.com/xiaowu0162/LongMemEval/blob/9e0b455f4ef0e2ab8f2e582289761153549043fc/src/generation/run_generation.py"
+    },
+    "src/generation/run_generation.sh": {
+      "bytes": 3308,
+      "git_blob_sha1": "a95ae534d229e477fa8e63dc383090f2d6006085",
+      "sha256": "6602147b866eca4a80acdf5e6689389586086216c9198fce7b8380b7495c5422",
+      "source_url": "https://github.com/xiaowu0162/LongMemEval/blob/9e0b455f4ef0e2ab8f2e582289761153549043fc/src/generation/run_generation.sh"
+    }
+  },
+  "protocol": {
+    "annotations": "Upstream removes has_answer on copied history; gold answer and evidence metadata are never passed to QA",
+    "con": false,
+    "cot": false,
+    "five_corrupted_LightMem_exclusions": "Not applied to FullText: this baseline has no LLMLingua compressor",
+    "gen_length": 800,
+    "history_format": "json",
+    "history_order": "Sessions sorted by date ascending; original role/content order within each session",
+    "max_retrieval_length": 126200,
+    "merge_key_expansion_into_value": "none",
+    "message_roles": [
+      "user"
+    ],
+    "model": "gpt-4o-mini-2024-07-18",
+    "model_max_length": 128000,
+    "official_judge_max_tokens": 10,
+    "official_judge_model": [
+      "gpt-4o-mini-2024-07-18",
+      "openai"
+    ],
+    "original_truncation": "If history exceeds max_retrieval_length, keep the first tokens of chronological history; caller must record any truncation",
+    "retriever_type": "orig-session",
+    "temperature": 0,
+    "topk_context": 1000,
+    "useronly": false
+  },
+  "repository": "https://github.com/xiaowu0162/LongMemEval",
+  "schema_version": 1
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Assets frozen for our reproduction; model revisions are not claimed to be the paper's historical revisions.",
+  "dataset": {
+    "repo_id": "xiaowu0162/longmemeval-cleaned",
+    "revision": "98d7416c24c778c2fee6e6f3006e7a073259d48f",
+    "filename": "longmemeval_s_cleaned.json",
+    "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+    "expected_instances": 500
+  },
+  "models": {
+    "compressor": {
+      "repo_id": "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank",
+      "revision": "5f0c82792b7ea14c6484e015b6a072009496b7f2"
+    },
+    "embedder": {
+      "repo_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    }
+  },
+  "pilot_selection": {
+    "rule": "first instance in the frozen file; full history; no gold-answer based selection",
+    "index": 0,
+    "r": 0.7,
+    "th": 512,
+    "purpose": "mechanical and resource pilot, not a full-data reproduction score"
+  }
+}

@@ -1,0 +1,24 @@
+# Credentials and local runtime outputs never belong in this repository.
+.env
+.env.*
+!.env.example
+.secrets/
+.ssh/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+data/
+cache/
+runs/
+*.sqlite*
+*.tar
+*.tar.gz
+*.part
+
