@@ -1,9 +1,14 @@
-# LightMem reproduction
+# Selective Memory Updating in LLM Agents
 
-Independent academic reproduction of **LightMem, FullText, and NaiveRAG** with
-`gpt-4o-mini-2024-07-18` on LongMemEval-S and LoCoMo. This repository accompanies
-a course report; it is not an official upstream implementation or a new memory
-algorithm.
+Source code for the final project report. We reproduced **LightMem, FullText, and
+NaiveRAG** on LongMemEval-S and LoCoMo, then evaluated **Prior-Guided LightMem**
+against a matched LightMem arm before and after offline consolidation. Both
+experiments used `gpt-4o-mini-2024-07-18`.
+
+| Report | Reproduction guide | Completed results |
+| --- | --- | --- |
+| Section 3, Tables 1–2 | [Baseline runners and all settings](docs/BASELINE_REPRODUCTION.md) | [Baseline aggregates](results/results.json) |
+| Sections 4–5, Table 3 | [Prior-Guided LightMem and both paired runs](docs/PRIOR_GUIDED.md) | [Paired aggregates](results/prior_guided_lightmem.json) |
 
 The actual public source we used is **copied into this repository**, with fixed
 revisions and original notices. No submodule checkout is required. Our execution,
@@ -18,7 +23,21 @@ hosts using exact revisions/checksums.
 - Read [third-party notices](THIRD_PARTY_NOTICES.md) and
   [implementation/deviation notes](docs/IMPLEMENTATION.md).
 
-## Recorded results
+## Verify the release without paid inference
+
+~~~bash
+python scripts/verify_sources.py
+python scripts/show_results.py
+python scripts/show_prior_guided_results.py
+python -m unittest discover -s tests -p 'test_public*.py' -v
+~~~
+
+The tests use Python 3.11 and the [FullText requirements](requirements-fulltext.txt).
+CUDA and the local weights are needed for live LightMem and NaiveRAG execution.
+See the guides for the full matrix, asset setup, budgeted commands and recorded
+versus fresh-run differences.
+
+## Recorded baseline results
 
 All 13 rows below are completed experiments, not dry-run outputs. The public
 export is [results/results.json](results/results.json); inspect without any
@@ -55,7 +74,7 @@ offline Calls/token discrepancies require the qualifications in the report and
 vendor/LightMem/       copied original core, toolkit, relevant experiments, license
 vendor/locomo/         copied original context formatter and its CC BY-NC license
 artifacts/fulltext-sources/  copied official LongMemEval functions + AST manifest
-reproduction/          unchanged historical experiment/audit/recovery wrappers
+reproduction/          historical experiment code and pinned paired method
 scripts/               new portable setup/verification/run entry points
 tests/                 historical tests and new offline entry-point tests
 provenance/            exact source and pretrained-file hashes
@@ -140,7 +159,7 @@ protocol metadata; use a different fresh output directory for execution. For
 NaiveRAG planning/execution, additionally pass the exact local snapshot path
 from `data/prepared.json` as `--embedder /path/to/MiniLM/snapshot`.
 
-## Run a fresh experiment explicitly
+## Run a fresh baseline experiment
 
 Keep `OPENAI_API_KEY` in your shell environment, never in a source file or CLI
 argument. Clear routing overrides for the direct OpenAI protocol. Set

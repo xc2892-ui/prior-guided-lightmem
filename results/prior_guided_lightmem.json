@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "report": {
+    "title": "Selective Memory Updating in LLM Agents",
+    "table": 3,
+    "page": 8,
+    "setup_page": 7,
+    "designated_pdf_sha256": "4edb0dde910249af5aecd13831d3486359f61d0d1ee6ed6a6b725f31bde12904"
+  },
+  "scope": {
+    "experiment": "Paired evaluation of LightMem and Prior-Guided LightMem for the final report's Table 3.",
+    "accuracy": "Compare matched questions within the same before- or after-offline-update snapshot.",
+    "memory_resources": "Total successful LLM requests, input/output tokens, and estimated API costs for memory construction and offline updating on evaluated histories.",
+    "excluded_from_memory_cost": [
+      "question answering",
+      "judging",
+      "access probes",
+      "unscored attempts",
+      "local compute and storage"
+    ],
+    "estimated_api_cost_nusd_definition": "Integer nanodollars (10^-9 USD), computed from API-reported usage at fixed model-snapshot rates.",
+    "table_3_display_columns": [
+      "lightmem",
+      "prior_guided_lightmem",
+      "change"
+    ],
+    "table_3_display_change_units": {
+      "accuracy": "percentage points",
+      "memory_resources": "percent relative to LightMem"
+    },
+    "rounding": "Compute changes from unrounded values. Report accuracy and changes to 2 decimals, tokens in thousands to 2 decimals, and estimated USD to 4 decimals."
+  },
+  "protocol": {
+    "baseline_upstream_repo": "https://github.com/zjunlp/LightMem",
+    "baseline_upstream_commit": "09b57f75d82cc90148b8c14ab258f2a49a3fae21",
+    "generative_model_snapshot": "gpt-4o-mini-2024-07-18",
+    "models": {
+      "compressor": {
+        "repo_id": "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank",
+        "revision": "5f0c82792b7ea14c6484e015b6a072009496b7f2"
+      },
+      "embedder": {
+        "repo_id": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+      }
+    },
+    "memory_manager": {
+      "max_tokens": 16000,
+      "temperature": 0.1,
+      "top_p": 0.1
+    },
+    "comparison_controls": "Separate stores and the same histories, questions, compression, topic segmentation, offline update procedure, QA retrieval and prompts, and judging settings within each benchmark.",
+    "prior_guided_lightmem": {
+      "comparison_arm_alias_in_audit": "plan1",
+      "candidate_limit": 3,
+      "context_token_limit": 128,
+      "instruction_tokens": 56,
+      "instruction_sha256": "9a0d96aa2b85a3658a78e0045840af9aecccece2515cd4513de91b322befc538",
+      "retrieval": "Same-history cosine similarity before writing this batch; pack complete prior records in rank order.",
+      "fallback": "Use the original extraction prompt when no prior context fits.",
+      "source_binding": "Each new fact must cite a source in the current batch. Both arms use strict batch/source binding."
+    },
+    "fixed_api_rates_nusd_per_token": {
+      "uncached_input": 150,
+      "cached_input": 75,
+      "output": 600
+    }
+  },
+  "benchmarks": {
+    "LongMemEval-S": {
+      "dataset": {
+        "repo_id": "xiaowu0162/longmemeval-cleaned",
+        "revision": "98d7416c24c778c2fee6e6f3006e7a073259d48f",
+        "filename": "longmemeval_s_cleaned.json",
+        "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "scheduled_histories": 500,
+        "evaluated_histories": 495,
+        "paper_exclusions_counted_incorrect_under_500_question_convention": 5
+      },
+      "run_configuration": {
+        "r": 0.6,
+        "th": 256,
+        "qa_retrieval_limit": 20,
+        "qa_and_judge": {
+          "max_tokens": 2000,
+          "temperature": 0,
+          "top_p": 0.8
+        },
+        "messages_use_config": "user_only",
+        "offline_update": {
+          "score_threshold": 0.8,
+          "top_k": 20,
+          "keep_top_n": 10,
+          "max_workers": 5
+        }
+      },
+      "accuracy": {
+        "pre_update": {
+          "scored_question_pairs": 495,
+          "correct": {
+            "lightmem": 372,
+            "prior_guided_lightmem": 362
+          },
+          "pair_outcomes": {
+            "both_correct": 339,
+            "lightmem_only_correct": 33,
+            "prior_guided_lightmem_only_correct": 23,
+            "both_incorrect": 100
+          },
+          "exact_two_sided_mcnemar_p": 0.22880554123435617,
+          "paper_protocol_denominator": 500
+        },
+        "post_update": {
+          "scored_question_pairs": 495,
+          "correct": {
+            "lightmem": 362,
+            "prior_guided_lightmem": 355
+          },
+          "pair_outcomes": {
+            "both_correct": 330,
+            "lightmem_only_correct": 32,
+            "prior_guided_lightmem_only_correct": 25,
+            "both_incorrect": 108
+          },
+          "exact_two_sided_mcnemar_p": 0.42704285650325524,
+          "paper_protocol_denominator": 500
+        }
+      },
+      "accuracy_analysis": "Question-level exact two-sided McNemar on 495 runnable pairs. Related abstention variants are treated as separate pairs. An equivalence margin was not prespecified.",
+      "memory_resources": {
+        "lightmem": {
+          "construction": {
+            "successful_llm_calls": 15555,
+            "input_tokens": 15553231,
+            "output_tokens": 5342369,
+            "total_tokens": 20895600,
+            "estimated_api_cost_nusd": 5531849250
+          },
+          "offline_update": {
+            "successful_llm_calls": 13025,
+            "input_tokens": 8099664,
+            "output_tokens": 571396,
+            "total_tokens": 8671060,
+            "estimated_api_cost_nusd": 1557787200
+          },
+          "build_plus_update": {
+            "successful_llm_calls": 28580,
+            "input_tokens": 23652895,
+            "output_tokens": 5913765,
+            "total_tokens": 29566660,
+            "estimated_api_cost_nusd": 7089636450
+          },
+          "entries_before_update": 142367,
+          "entries_after_update": 141910
+        },
+        "prior_guided_lightmem": {
+          "construction": {
+            "successful_llm_calls": 15555,
+            "input_tokens": 17606214,
+            "output_tokens": 4831927,
+            "total_tokens": 22438141,
+            "estimated_api_cost_nusd": 5532801900
+          },
+          "offline_update": {
+            "successful_llm_calls": 10461,
+            "input_tokens": 6518909,
+            "output_tokens": 488784,
+            "total_tokens": 7007693,
+            "estimated_api_cost_nusd": 1271106750
+          },
+          "build_plus_update": {
+            "successful_llm_calls": 26016,
+            "input_tokens": 24125123,
+            "output_tokens": 5320711,
+            "total_tokens": 29445834,
+            "estimated_api_cost_nusd": 6803908650
+          },
+          "entries_before_update": 126768,
+          "entries_after_update": 126397
+        }
+      },
+      "table_3_display": {
+        "pre_update_accuracy_percent": [
+          "75.15",
+          "73.13",
+          "-2.02"
+        ],
+        "post_update_accuracy_percent": [
+          "73.13",
+          "71.72",
+          "-1.41"
+        ],
+        "construction_calls": [
+          "15555",
+          "15555",
+          "0.00"
+        ],
+        "offline_update_calls": [
+          "13025",
+          "10461",
+          "-19.69"
+        ],
+        "post_update_entries": [
+          "141910",
+          "126397",
+          "-10.93"
+        ],
+        "construction_tokens_k": [
+          "20895.60",
+          "22438.14",
+          "+7.38"
+        ],
+        "offline_update_tokens_k": [
+          "8671.06",
+          "7007.69",
+          "-19.18"
+        ],
+        "build_plus_update_tokens_k": [
+          "29566.66",
+          "29445.83",
+          "-0.41"
+        ],
+        "construction_api_cost_usd": [
+          "5.5318",
+          "5.5328",
+          "+0.02"
+        ],
+        "offline_update_api_cost_usd": [
+          "1.5578",
+          "1.2711",
+          "-18.40"
+        ],
+        "build_plus_update_api_cost_usd": [
+          "7.0896",
+          "6.8039",
+          "-4.03"
+        ]
+      }
+    },
+    "LoCoMo": {
+      "dataset": {
+        "url": "https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/data/locomo10.json",
+        "sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+        "evaluated_histories": 10,
+        "scored_questions_per_snapshot": 1540,
+        "nonadversarial_question_categories": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "pilot_histories": 4,
+        "continuation_histories": 6
+      },
+      "run_configuration": {
+        "r": 0.8,
+        "th": 768,
+        "qa_retrieval_limit": 60,
+        "qa_retrieval_mode": "combined",
+        "qa": {
+          "max_tokens": 16384,
+          "message_role": "system",
+          "temperature": 0
+        },
+        "judge": {
+          "labels": [
+            "CORRECT",
+            "WRONG"
+          ],
+          "max_tokens": 16384,
+          "message_role": "user",
+          "response_format": {
+            "type": "json_object"
+          },
+          "temperature": 0
+        },
+        "messages_use_config": "user_only",
+        "offline_update": {
+          "keep_top_n": 10,
+          "max_workers": 5,
+          "score_threshold": 0.9,
+          "top_k": 20
+        }
+      },
+      "accuracy": {
+        "pre_update": {
+          "scored_question_pairs": 1540,
+          "correct": {
+            "lightmem": 1120,
+            "prior_guided_lightmem": 1127
+          },
+          "pair_outcomes": {
+            "both_correct": 1024,
+            "lightmem_only_correct": 96,
+            "prior_guided_lightmem_only_correct": 103,
+            "both_incorrect": 317
+          },
+          "histories_by_accuracy_change": {
+            "improved": 4,
+            "unchanged": 0,
+            "declined": 6
+          }
+        },
+        "post_update": {
+          "scored_question_pairs": 1540,
+          "correct": {
+            "lightmem": 1134,
+            "prior_guided_lightmem": 1128
+          },
+          "pair_outcomes": {
+            "both_correct": 1030,
+            "lightmem_only_correct": 104,
+            "prior_guided_lightmem_only_correct": 98,
+            "both_incorrect": 308
+          },
+          "histories_by_accuracy_change": {
+            "improved": 3,
+            "unchanged": 0,
+            "declined": 7
+          }
+        }
+      },
+      "accuracy_analysis": "Descriptive comparison because questions from each of the ten histories share a memory bank. Table 3 reports no LoCoMo p-value.",
+      "memory_resources": {
+        "lightmem": {
+          "construction": {
+            "successful_llm_calls": 231,
+            "input_tokens": 628201,
+            "output_tokens": 176889,
+            "total_tokens": 805090,
+            "estimated_api_cost_nusd": 183073950
+          },
+          "offline_update": {
+            "successful_llm_calls": 71,
+            "input_tokens": 44071,
+            "output_tokens": 2955,
+            "total_tokens": 47026,
+            "estimated_api_cost_nusd": 8383650
+          },
+          "build_plus_update": {
+            "successful_llm_calls": 302,
+            "input_tokens": 672272,
+            "output_tokens": 179844,
+            "total_tokens": 852116,
+            "estimated_api_cost_nusd": 191457600
+          },
+          "entries_before_update": 4389,
+          "entries_after_update": 4387
+        },
+        "prior_guided_lightmem": {
+          "construction": {
+            "successful_llm_calls": 231,
+            "input_tokens": 660480,
+            "output_tokens": 140937,
+            "total_tokens": 801417,
+            "estimated_api_cost_nusd": 165845400
+          },
+          "offline_update": {
+            "successful_llm_calls": 33,
+            "input_tokens": 20504,
+            "output_tokens": 1560,
+            "total_tokens": 22064,
+            "estimated_api_cost_nusd": 4011600
+          },
+          "build_plus_update": {
+            "successful_llm_calls": 264,
+            "input_tokens": 680984,
+            "output_tokens": 142497,
+            "total_tokens": 823481,
+            "estimated_api_cost_nusd": 169857000
+          },
+          "entries_before_update": 3329,
+          "entries_after_update": 3329
+        }
+      },
+      "table_3_display": {
+        "pre_update_accuracy_percent": [
+          "72.73",
+          "73.18",
+          "+0.45"
+        ],
+        "post_update_accuracy_percent": [
+          "73.64",
+          "73.25",
+          "-0.39"
+        ],
+        "construction_calls": [
+          "231",
+          "231",
+          "0.00"
+        ],
+        "offline_update_calls": [
+          "71",
+          "33",
+          "-53.52"
+        ],
+        "post_update_entries": [
+          "4387",
+          "3329",
+          "-24.12"
+        ],
+        "construction_tokens_k": [
+          "805.09",
+          "801.42",
+          "-0.46"
+        ],
+        "offline_update_tokens_k": [
+          "47.03",
+          "22.06",
+          "-53.08"
+        ],
+        "build_plus_update_tokens_k": [
+          "852.12",
+          "823.48",
+          "-3.36"
+        ],
+        "construction_api_cost_usd": [
+          "0.1831",
+          "0.1658",
+          "-9.41"
+        ],
+        "offline_update_api_cost_usd": [
+          "0.0084",
+          "0.0040",
+          "-52.15"
+        ],
+        "build_plus_update_api_cost_usd": [
+          "0.1915",
+          "0.1699",
+          "-11.28"
+        ]
+      }
+    }
+  },
+  "provenance": [
+    {
+      "description": "Completed LongMemEval-S paired-run aggregate",
+      "sha256": "07689ad52613c2b6efef0964f619db2845b03b1f71a9d65229be460c0d14a812"
+    },
+    {
+      "description": "Frozen LongMemEval-S run protocol",
+      "sha256": "22fb2e66f4f0b8cfc2773366124fdb8763b14021540d672583fc09a888120956"
+    },
+    {
+      "description": "Verified combined LoCoMo pilot and continuation aggregate",
+      "sha256": "c88e29950a7d3473bc7ff7055369ade86450af81e6c709b2526679acb3edb235"
+    },
+    {
+      "description": "Frozen LoCoMo pilot protocol",
+      "sha256": "5781afa2c53a8c8a3d0563031d06ca6a72aa00efa3e83b6d0af87bbdeb4da357"
+    },
+    {
+      "description": "Frozen LoCoMo continuation protocol",
+      "sha256": "2539ea60a44724d8a39f897d7957749255bcf93cfd4aa223c5f9da73a80c5909"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "scope": "Source files for the final paired experiments, checked byte-for-byte against archived deployments. The launchers under scripts/ are portable entry points added for release.",
+  "upstream_lightmem_commit": "09b57f75d82cc90148b8c14ab258f2a49a3fae21",
+  "files": [
+    {
+      "path": "reproduction/prior_guided/api_global_budget.py",
+      "bytes": 18823,
+      "sha256": "1499159b4f5cba1ffd8e2ed426265475f54639d73230769b94027946b651f0da",
+      "role": "Frozen LoCoMo paired deployment"
+    },
+    {
+      "path": "reproduction/prior_guided/api_meter.py",
+      "bytes": 26305,
+      "sha256": "38ed580bfae0c76d13dd9e8621c55b21e9411a0c7a06afb355e3b5ce9c9bb0ad",
+      "role": "Frozen LoCoMo paired deployment"
+    },
+    {
+      "path": "reproduction/prior_guided/lme_frozen/api_global_budget.py",
+      "bytes": 18823,
+      "sha256": "1499159b4f5cba1ffd8e2ed426265475f54639d73230769b94027946b651f0da",
+      "role": "LongMemEval-S continuation accounting with strict default"
+    },
+    {
+      "path": "reproduction/prior_guided/lme_frozen/api_meter.py",
+      "bytes": 26305,
+      "sha256": "38ed580bfae0c76d13dd9e8621c55b21e9411a0c7a06afb355e3b5ce9c9bb0ad",
+      "role": "LongMemEval-S continuation accounting with strict default"
+    },
+    {
+      "path": "reproduction/prior_guided/lme_frozen/plan1_lightmem.py",
+      "bytes": 15018,
+      "sha256": "398c654fcdb90bec1e503be3174fa121fca1db6befda74f883001b702a3896ca",
+      "role": "Frozen LongMemEval-S scientific source"
+    },
+    {
+      "path": "reproduction/prior_guided/lme_frozen/plan1_selection.py",
+      "bytes": 4597,
+      "sha256": "4762f75083cc80ea8540b8426f44b793704994518188ada9cc633c1a96e5c9a0",
+      "role": "Frozen LongMemEval-S scientific source"
+    },
+    {
+      "path": "reproduction/prior_guided/lme_frozen/run_official_compatible_adapter.py",
+      "bytes": 20044,
+      "sha256": "94ccf1e77466866eec2afd03dfaae1280d7e3e884cdb4ec15cf091a8f9bbf30c",
+      "role": "Frozen LongMemEval-S scientific source"
+    },
+    {
+      "path": "reproduction/prior_guided/lme_frozen/run_plan1.py",
+      "bytes": 23550,
+      "sha256": "dd2f403e86749dfecc93bfea1fef7a59515aaedcd993581828c25f6fe4be3ef1",
+      "role": "Frozen LongMemEval-S scientific source"
+    },
+    {
+      "path": "reproduction/prior_guided/plan1_lightmem.py",
+      "bytes": 16199,
+      "sha256": "1ea49c65ba767a956c3d318d7fa693ed93b67aa46b20fb2d4229391307940b1a",
+      "role": "Frozen LoCoMo paired deployment"
+    },
+    {
+      "path": "reproduction/prior_guided/plan1_selection.py",
+      "bytes": 4597,
+      "sha256": "4762f75083cc80ea8540b8426f44b793704994518188ada9cc633c1a96e5c9a0",
+      "role": "Frozen LoCoMo paired deployment"
+    },
+    {
+      "path": "reproduction/prior_guided/run_official_compatible_adapter.py",
+      "bytes": 20044,
+      "sha256": "94ccf1e77466866eec2afd03dfaae1280d7e3e884cdb4ec15cf091a8f9bbf30c",
+      "role": "Frozen LoCoMo paired deployment"
+    },
+    {
+      "path": "reproduction/prior_guided/run_plan1.py",
+      "bytes": 23631,
+      "sha256": "35729aae3088efaf1b9cac17049d60c13aee3be6577df58c5925efa7e274feb6",
+      "role": "Frozen LoCoMo paired deployment"
+    },
+    {
+      "path": "reproduction/prior_guided/run_plan1_locomo.py",
+      "bytes": 22601,
+      "sha256": "0d0decbdea75d8b82080ac5134e0c02a4ce4eee723a9d6340facc6ba1f5568d4",
+      "role": "Frozen LoCoMo paired deployment"
+    },
+    {
+      "path": "reproduction/prior_guided/run_plan1_locomo_remaining.py",
+      "bytes": 9225,
+      "sha256": "1e1cd1a5cad1780c4aeed8458be5d056ee157167a15b3a6289296b30e9133177",
+      "role": "Frozen LoCoMo paired deployment"
+    },
+    {
+      "path": "reproduction/run_locomo.py",
+      "bytes": 41897,
+      "sha256": "ea6f42176cef145b3d5ad53d476a165dcf9e89b48b988964232d56c7a00bd809",
+      "role": "Shared LightMem adapter"
+    },
+    {
+      "path": "reproduction/run_longmemeval.py",
+      "bytes": 41331,
+      "sha256": "215a3711380006d189ef1c58a3e8226bb54c51352cbd9054b13b16df02d18e30",
+      "role": "Shared LightMem adapter"
+    },
+    {
+      "path": "reproduction/run_official_compatible_adapter.py",
+      "bytes": 20044,
+      "sha256": "94ccf1e77466866eec2afd03dfaae1280d7e3e884cdb4ec15cf091a8f9bbf30c",
+      "role": "Shared LightMem adapter"
+    }
+  ]
+}

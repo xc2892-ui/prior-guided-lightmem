@@ -44,7 +44,7 @@ rerun the paid experiments or claim a new numerical result.
 
 ## Recorded protocol and limitations
 
-- Scope is 13 GPT-only rows: LightMem 9, FullText 2, NaiveRAG 2. No Qwen, GLM,
+- Baseline scope is 13 GPT-only rows: LightMem 9, FullText 2, NaiveRAG 2. No Qwen, GLM,
   LangMem, Mem0, A-MEM, or MemoryOS experiment is included.
 - Model snapshot is `gpt-4o-mini-2024-07-18`; datasets/model revisions are locked.
   New calls are nondeterministic and hosted model availability may change.
@@ -84,3 +84,20 @@ summary hash. Known usage-priced API total was $38.10678510, with a permanent
 unknown upper bound $0.06740115 (upper $38.17418625), excluding GPU/storage.
 These values reconcile returned usage at locked prices; they are not an
 independent provider billing-dashboard verification.
+
+
+## Prior-Guided LightMem
+
+The final report additionally compares two independent LightMem stores in each
+benchmark. The paired experiment changes only the treatment arm's extraction
+context. The baseline arm has the same strict source binding and no prior
+context. The frozen comparison runs the compressor, topic segmentation,
+offline updating, retrieval and judging with the same settings for both arms.
+
+`reproduction/prior_guided/` holds the actual LoCoMo paired code and metering
+from the frozen deployment. Its `lme_frozen/` folder holds the LongMemEval-S
+scientific code used by the archived campaign and the later accounting layer.
+The original baseline runner and accounting files remain separately pinned.
+See [the paired source manifest](../provenance/prior-guided-sources.json) and
+[Table 3 guide](PRIOR_GUIDED.md) for code scope, fresh execution and the
+differences from historical checkpoint recovery.

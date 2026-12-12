@@ -35,3 +35,5 @@ Please cite the original LightMem paper
 ([ACL 2024](https://aclanthology.org/2024.acl-long.747/)), as well as the
 upstream code revisions above. See each original README for author-provided
 BibTeX and full credits.
+
+Prior-Guided LightMem draws on [Nemori](https://aclanthology.org/2026.acl-long.1607/) for the idea of using previously stored information to guide retention. The paired experiment includes our extraction hook and uses no copied Nemori implementation.

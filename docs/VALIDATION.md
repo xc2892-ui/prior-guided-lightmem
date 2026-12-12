@@ -46,3 +46,24 @@ python scripts/show_results.py
 python -m unittest discover -s tests -p 'test_public*.py' -v
 python -m pip check
 ```
+
+## Final report source update, 2026-12-12
+
+- Verified the 190 baseline source files and 17 paired source bindings against
+  their SHA-256 manifests. The fixture-based SDK and entry-point suite passed
+  20 tests in Python 3.11 with OpenAI SDK 2.3.0. Dependency checks passed.
+- Downloaded both public, checksum-pinned datasets through the published
+  preparation command. Dry plans checked the baseline cohort and the paired
+  cohorts of 495 LongMemEval-S histories and 10 LoCoMo histories with 1,540
+  questions. This also verified the LoCoMo smoke scope on one complete history.
+- Reproduced the 22 reported Table 3 benchmark-metric rows at their published
+  rounding from compact aggregates of the completed runs. Verified the exact
+  two-sided McNemar p-values for LongMemEval-S. The LoCoMo accuracy result uses
+  the descriptive protocol from the report.
+- Verified source and instructions without hosted inference. These release
+  checks cover data, code binding, local admission and scoring/accounting
+  logic. They do not constitute a fresh GPU or paid benchmark execution.
+
+The final project uses the entry points in [Baseline reproduction](BASELINE_REPRODUCTION.md)
+and [Prior-Guided LightMem](PRIOR_GUIDED.md). Both guides document the historical
+settings and when the fresh launchers differ from the archived orchestration.
