@@ -16,9 +16,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 11002,
-      "sha256": "8ee1be7f78838a0c54457e34282dc3fedf008747f6d5f2c92b69c2216194e2cf",
-      "git_blob_sha1": "ae56c399a0f0dc4ad8d1da8c2d5011b7c4c198b8"
+      "bytes": 11967,
+      "sha256": "730494b1e07ebc44b3df5d7e02932316efd9252f3bcac8206fada8e51600a96a",
+      "git_blob_sha1": "af1169a4750d88c4b3c0675ff469070b051c5ecc"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",

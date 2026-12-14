@@ -10,6 +10,23 @@ experiments used `gpt-4o-mini-2024-07-18`.
 | Section 3, Tables 1–2 | [Baseline runners and all settings](docs/BASELINE_REPRODUCTION.md) | [Baseline aggregates](results/results.json) |
 | Sections 4–5, Table 3 | [Prior-Guided LightMem and both paired runs](docs/PRIOR_GUIDED.md) | [Paired aggregates](results/prior_guided_lightmem.json) |
 
+## Project contributions
+
+**Our method and experiments.** Prior-Guided LightMem retrieves up to three
+previously stored entries from the same history and supplies a block of complete
+records of up to 128 tokens as read-only context to LightMem's existing Light2
+extraction call. The prompt asks the extractor to omit facts clearly covered by
+those records. We compare this change with a matched LightMem arm on 495
+LongMemEval-S questions and 1,540 LoCoMo questions before and after offline
+updating. See the [method implementation](reproduction/prior_guided/) and
+[paired experiment commands](docs/PRIOR_GUIDED.md).
+
+**Existing work.** We build on the [pinned LightMem code](vendor/LightMem/) for
+compression, fact extraction, storage, and offline updating. Nemori's use of
+prior knowledge to guide memory formation motivates our change to the Light2
+prompt. The [third-party notices](THIRD_PARTY_NOTICES.md) list the upstream
+revisions, licenses, and citations.
+
 The actual public source we used is **copied into this repository**, with fixed
 revisions and original notices. No submodule checkout is required. Our execution,
 accounting, audit, recovery, and compatibility code is included separately.
@@ -97,8 +114,8 @@ run on CPU. Hosted OpenAI inference and local model downloads require Internet.
 API access/credits are not supplied by this repository.
 
 ```bash
-git clone https://github.com/xc2892-ui/lightmem-reproduction.git
-cd lightmem-reproduction
+git clone https://github.com/xc2892-ui/prior-guided-lightmem.git
+cd prior-guided-lightmem
 python3.11 -m venv .venv
 source .venv/bin/activate
 
